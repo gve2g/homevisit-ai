@@ -51,6 +51,12 @@ export interface ProvidersApiResponse {
   totalPages: number;
   source: string;
   country: CountryCode;
+  facets?: {
+    all: number;
+    privatePay: number;
+    nonProfit: number;
+    provincial: number;
+  };
   providers: Provider[];
   error?: string;
   details?: string;

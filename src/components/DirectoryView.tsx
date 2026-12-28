@@ -56,6 +56,7 @@ export function DirectoryView({
   const [providers, setProviders] = useState<Provider[]>([]);
   const [totalCount, setTotalCount] = useState(0);
   const [totalPages, setTotalPages] = useState(1);
+  const [facets, setFacets] = useState<ProvidersApiResponse["facets"]>(undefined);
   const [sourceLabel, setSourceLabel] = useState("");
   const [loading, setLoading] = useState(true);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
@@ -113,6 +114,7 @@ export function DirectoryView({
         setProviders(data.providers || []);
         setTotalCount(data.totalCount ?? (data.providers?.length || 0));
         setTotalPages(data.totalPages || 1);
+        setFacets(data.facets);
         setSourceLabel(data.source || "");
       } catch (err) {
         if ((err as Error).name !== "AbortError") {
@@ -395,8 +397,10 @@ export function DirectoryView({
               className="border border-slate-200 rounded-lg px-2.5 py-1.5 text-xs font-medium bg-white text-slate-700"
             >
               <option value="recommended">
-                {country === "CA" ? "Public Health & A–Z" : "Alphabetical (A–Z)"}
+                {country === "CA" ? "Private Agencies First" : "Alphabetical (A–Z)"}
               </option>
+              {country === "CA" && <option value="name_asc">Alphabetical (A–Z)</option>}
+              {country === "CA" && <option value="public_first">Provincial Health First</option>}
               {country === "US" && <option value="rating_desc">Highest CMS Rating</option>}
               <option value="city_asc">City (A–Z)</option>
             </select>
@@ -440,6 +444,41 @@ export function DirectoryView({
                 </a>
               )}
             </div>
+          </div>
+        )}
+
+        {/* Canadian Provider Category Quick Tabs */}
+        {country === "CA" && facets && (
+          <div className="mb-5 flex flex-wrap items-center gap-2">
+            {[
+              { value: "", label: "All Providers", count: facets.all },
+              { value: "Private-Pay", label: "Private-Pay Agencies", count: facets.privatePay },
+              { value: "Accredited Non-Profit", label: "Accredited Non-Profits", count: facets.nonProfit },
+              { value: "Provincial Health", label: "Provincial Public Health", count: facets.provincial },
+            ].map((tab) => {
+              const active = certification === tab.value;
+              return (
+                <button
+                  key={tab.label}
+                  type="button"
+                  onClick={() => setCertification(tab.value)}
+                  className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold border transition cursor-pointer ${
+                    active
+                      ? "bg-slate-900 text-white border-slate-900 shadow-xs"
+                      : "bg-white text-slate-700 border-slate-200 hover:border-teal-300 hover:text-teal-800"
+                  }`}
+                >
+                  <span>{tab.label}</span>
+                  <span
+                    className={`px-1.5 py-0.5 rounded-md text-[11px] ${
+                      active ? "bg-white/20 text-white" : "bg-slate-100 text-slate-600"
+                    }`}
+                  >
+                    {tab.count}
+                  </span>
+                </button>
+              );
+            })}
           </div>
         )}
 

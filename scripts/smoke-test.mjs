@@ -74,23 +74,35 @@ async function run() {
     console.log(`  [PASS] US single provider detail lookup ("${data.provider.name}")`);
   }
 
-  // 6. Canada Directory: Full & Provincial/Language Filtering
+  // 6. Canada Directory: Full, BC Private Agencies, & Provincial/Language Filtering
   {
     const resAll = await fetch(`${BASE}/api/providers?country=CA&pageSize=50`);
     assert(resAll.status === 200, `CA all returned ${resAll.status}`);
     const allData = await resAll.json();
-    assert(allData.totalCount >= 30, `Expected >=30 CA providers, got ${allData.totalCount}`);
+    assert(allData.totalCount >= 100, `Expected >=100 CA providers, got ${allData.totalCount}`);
+
+    const resBc = await fetch(`${BASE}/api/providers?country=CA&state=BC&pageSize=50`);
+    const bcData = await resBc.json();
+    assert(bcData.totalCount >= 45, `Expected >=45 BC providers, got ${bcData.totalCount}`);
+    assert(
+      bcData.facets && bcData.facets.privatePay >= 40,
+      `Expected >=40 BC Private-Pay agencies, got ${bcData.facets?.privatePay}`
+    );
+    assert(
+      bcData.providers[0]?.certification_type === "Private-Pay",
+      `Expected BC default sort to lead with Private-Pay, got ${bcData.providers[0]?.certification_type}`
+    );
 
     const resQc = await fetch(`${BASE}/api/providers?country=CA&state=QC&language=French`);
     const qcData = await resQc.json();
-    assert(qcData.totalCount >= 2, `Expected >=2 French QC providers, got ${qcData.totalCount}`);
+    assert(qcData.totalCount >= 5, `Expected >=5 French QC providers, got ${qcData.totalCount}`);
 
     const resOne = await fetch(`${BASE}/api/providers?id=CA-ON-001`);
     assert(resOne.status === 200, `CA single lookup returned ${resOne.status}`);
     const oneData = await resOne.json();
     assert(oneData.provider?.city === "Toronto", "CA-ON-001 should be in Toronto");
     console.log(
-      `  [PASS] Canada directory (total=${allData.totalCount}, QC French=${qcData.totalCount}, detail OK)`
+      `  [PASS] Canada directory (total=${allData.totalCount}, BC=${bcData.totalCount} [${bcData.facets.privatePay} private], QC French=${qcData.totalCount}, detail OK)`
     );
   }
 

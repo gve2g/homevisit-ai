@@ -198,7 +198,11 @@ export function filterCanadaProviders(params: {
   sort: string;
   page: number;
   pageSize: number;
-}): { providers: Provider[]; totalCount: number } {
+}): {
+  providers: Provider[];
+  totalCount: number;
+  facets: { all: number; privatePay: number; nonProfit: number; provincial: number };
+} {
   const { state, query, service, certification, language, sort, page, pageSize } = params;
   const qNorm = query.toLowerCase().trim();
   const qCompact = qNorm.replace(/\s+/g, "");
@@ -206,9 +210,9 @@ export function filterCanadaProviders(params: {
   const certNorm = certification.toLowerCase().trim();
   const langNorm = language.toLowerCase().trim();
 
-  const filtered = (canadaSeed as Provider[]).filter((p) => {
+  // Base match (before certification category tab) so counts stay accurate across tabs
+  const baseMatched = (canadaSeed as Provider[]).filter((p) => {
     if (state && p.state_province.toUpperCase() !== state) return false;
-    if (certNorm && p.certification_type.toLowerCase() !== certNorm) return false;
     if (
       langNorm &&
       !(p.languages || []).some((l) => l.toLowerCase().includes(langNorm))
@@ -228,17 +232,38 @@ export function filterCanadaProviders(params: {
     return true;
   });
 
+  const facets = {
+    all: baseMatched.length,
+    privatePay: baseMatched.filter((p) => p.certification_type === "Private-Pay").length,
+    nonProfit: baseMatched.filter((p) => p.certification_type === "Accredited Non-Profit").length,
+    provincial: baseMatched.filter((p) => p.certification_type === "Provincial Health").length,
+  };
+
+  const filtered = certNorm
+    ? baseMatched.filter((p) => p.certification_type.toLowerCase() === certNorm)
+    : [...baseMatched];
+
+  const certRank = (p: Provider, publicFirst: boolean) => {
+    if (publicFirst) {
+      return p.certification_type === "Provincial Health" ? 0 : 1;
+    }
+    if (p.certification_type === "Private-Pay") return 0;
+    if (p.certification_type === "Accredited Non-Profit") return 1;
+    return 2;
+  };
+
   filtered.sort((a, b) => {
     if (a.is_sponsored !== b.is_sponsored) return a.is_sponsored ? -1 : 1;
     if (sort === "city_asc") {
       const c = a.city.localeCompare(b.city);
       if (c !== 0) return c;
-    }
-    if (sort === "recommended") {
-      // Provincial public intake offices first after sponsored, then alphabetical
-      const aPub = a.certification_type === "Provincial Health" ? 0 : 1;
-      const bPub = b.certification_type === "Provincial Health" ? 0 : 1;
-      if (aPub !== bPub) return aPub - bPub;
+    } else if (sort === "public_first") {
+      const r = certRank(a, true) - certRank(b, true);
+      if (r !== 0) return r;
+    } else if (sort === "recommended") {
+      // Private-Pay & Accredited Non-Profit agencies first; Provincial Health intake is also shown in top callout
+      const r = certRank(a, false) - certRank(b, false);
+      if (r !== 0) return r;
     }
     return a.name.localeCompare(b.name);
   });
@@ -246,7 +271,7 @@ export function filterCanadaProviders(params: {
   const totalCount = filtered.length;
   const start = (page - 1) * pageSize;
   const paged = filtered.slice(start, start + pageSize);
-  return { providers: paged, totalCount };
+  return { providers: paged, totalCount, facets };
 }
 
 export default async (req: Request, _context: Context) => {
@@ -328,7 +353,7 @@ export default async (req: Request, _context: Context) => {
     );
 
     if (country === "CA") {
-      const { providers, totalCount } = filterCanadaProviders({
+      const { providers, totalCount, facets } = filterCanadaProviders({
         state,
         query,
         service,
@@ -348,7 +373,8 @@ export default async (req: Request, _context: Context) => {
           pageSize,
           totalPages,
           country: "CA",
-          source: "Provincial Health Authorities & Canadian Registry Directory",
+          facets,
+          source: "Canadian Private, Non-Profit & Provincial Home Care Directory",
           providers,
         }),
         { status: 200, headers: jsonHeaders }
