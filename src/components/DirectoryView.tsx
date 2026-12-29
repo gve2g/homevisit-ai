@@ -178,21 +178,21 @@ export function DirectoryView({
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 text-xs font-medium text-teal-200 bg-teal-900/60 border border-teal-700/60 px-3 py-1 rounded-full mb-4">
               <ShieldCheck className="w-3.5 h-3.5 text-teal-300" />
-              <span>Neutral North American Directory &middot; Live CMS &amp; Canadian Registries</span>
+              <span>Neutral North American Directory &middot; CMS Data &amp; Canadian Provider List</span>
             </div>
 
             <h1 className="text-3xl sm:text-4xl lg:text-[2.6rem] font-bold tracking-tight leading-tight mb-3">
               {currentRegionInfo
                 ? `Home Health & Care Providers in ${currentRegionInfo.name}`
                 : country === "US"
-                  ? "Find Verified Home Health Agencies Across the United States"
+                  ? "Find Medicare-Certified Home Health Agencies Across the United States"
                   : "Find Public & Private Home Care Across Canada"}
             </h1>
 
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed mb-7">
               {country === "US"
-                ? "Search 12,400+ Medicare-certified home health agencies across all 50 states and DC with live CMS 5-star quality ratings and clinical outcomes."
-                : "Browse official provincial and territorial public home care intake offices alongside accredited non-profit and private-pay home care agencies across all 13 provinces and territories."}
+                ? "Search 12,400+ Medicare-certified home health agencies across all 50 states and DC with CMS 5-star quality ratings and clinical outcomes."
+                : "Browse official provincial and territorial public home care intake offices alongside accredited non-profit and private-pay home care agencies across all 10 provinces and 3 territories."}
             </p>
           </div>
 
@@ -207,7 +207,7 @@ export function DirectoryView({
                   : "text-slate-300 hover:text-white"
               }`}
             >
-              United States (CMS Live)
+              United States
             </button>
             <button
               type="button"
@@ -218,7 +218,7 @@ export function DirectoryView({
                   : "text-slate-300 hover:text-white"
               }`}
             >
-              Canada (All 13 Provinces)
+              Canada
             </button>
           </div>
 
@@ -238,7 +238,7 @@ export function DirectoryView({
                 <option value="">
                   {country === "US"
                     ? "All US States & Territories (12,400+)"
-                    : "All 13 Canadian Provinces & Territories"}
+                    : "All Provinces & Territories"}
                 </option>
                 {regions.map((r) => (
                   <option key={r.code} value={r.code}>
@@ -396,10 +396,8 @@ export function DirectoryView({
               onChange={(e) => setSort(e.target.value)}
               className="border border-slate-200 rounded-lg px-2.5 py-1.5 text-xs font-medium bg-white text-slate-700"
             >
-              <option value="recommended">
-                {country === "CA" ? "Private Agencies First" : "Alphabetical (A–Z)"}
-              </option>
-              {country === "CA" && <option value="name_asc">Alphabetical (A–Z)</option>}
+              <option value="recommended">Alphabetical (A–Z)</option>
+              {country === "CA" && <option value="private_first">Private Agencies First</option>}
               {country === "CA" && <option value="public_first">Provincial Health First</option>}
               {country === "US" && <option value="rating_desc">Highest CMS Rating</option>}
               <option value="city_asc">City (A–Z)</option>
@@ -486,7 +484,7 @@ export function DirectoryView({
         <div className="flex flex-wrap items-center justify-between gap-2 mb-5">
           <div className="text-sm text-slate-700">
             {loading ? (
-              <span className="text-slate-500">Searching verified providers...</span>
+              <span className="text-slate-500">Searching providers...</span>
             ) : (
               <span>
                 Showing{" "}

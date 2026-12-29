@@ -133,7 +133,7 @@ export function GuidesView({ navigate }: GuidesViewProps) {
             onClick={() => navigate("/ca")}
             className="inline-flex items-center gap-1.5 text-sm font-semibold text-teal-700 hover:text-teal-900 pt-2 cursor-pointer"
           >
-            Browse All 13 Canadian Provinces &amp; Territories <ArrowRight className="w-4 h-4" />
+            Browse All Provinces &amp; Territories <ArrowRight className="w-4 h-4" />
           </button>
         </article>
       </section>

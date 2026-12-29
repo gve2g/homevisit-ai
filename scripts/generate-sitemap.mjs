@@ -18,6 +18,7 @@ const CA_CODES = ["AB","BC","MB","NB","NL","NS","NT","NU","ON","PE","QC","SK","Y
 
 const urls = [
   { loc: "/", priority: "1.0", changefreq: "weekly" },
+  { loc: "/acquire", priority: "0.9", changefreq: "weekly" },
   { loc: "/us", priority: "0.9", changefreq: "weekly" },
   { loc: "/ca", priority: "0.9", changefreq: "weekly" },
   { loc: "/guides", priority: "0.8", changefreq: "monthly" },

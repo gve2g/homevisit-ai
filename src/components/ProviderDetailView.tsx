@@ -155,9 +155,12 @@ export function ProviderDetailView({
   }
 
   const regionInfo = getRegionInfo(provider.country, provider.state_province);
-  const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-    `${provider.name}, ${provider.street_address}, ${provider.city}, ${provider.state_province} ${provider.postal_code}`
-  )}`;
+  const hasStreetAddress = Boolean(provider.street_address && provider.street_address.trim());
+  const mapsUrl = hasStreetAddress
+    ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+        `${provider.name}, ${provider.street_address}, ${provider.city}, ${provider.state_province} ${provider.postal_code}`
+      )}`
+    : null;
 
   const handleCopyLink = async () => {
     try {
@@ -457,10 +460,22 @@ export function ProviderDetailView({
               <div className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-teal-700 shrink-0 mt-0.5" />
                 <div>
-                  <div className="font-medium text-slate-900">{provider.street_address}</div>
-                  <div className="text-slate-600">
-                    {provider.city}, {provider.state_province} {provider.postal_code}
-                  </div>
+                  {hasStreetAddress ? (
+                    <>
+                      <div className="font-medium text-slate-900">{provider.street_address}</div>
+                      <div className="text-slate-600">
+                        {provider.city}, {provider.state_province}
+                        {provider.postal_code ? ` ${provider.postal_code}` : ""}
+                      </div>
+                    </>
+                  ) : (
+                    <>
+                      <div className="font-medium text-slate-900">Service area only</div>
+                      <div className="text-slate-600">
+                        {provider.coverage_area || `${provider.city}, ${provider.state_province}`}
+                      </div>
+                    </>
+                  )}
                   <div className="text-xs text-slate-400">
                     {provider.country === "US" ? "United States" : "Canada"}
                   </div>
@@ -487,15 +502,17 @@ export function ProviderDetailView({
                 </a>
               )}
 
-              <a
-                href={mapsUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full inline-flex items-center justify-center gap-2 border border-slate-200 text-slate-700 font-medium text-sm px-4 py-2.5 rounded-xl hover:bg-slate-50 transition"
-              >
-                <MapPin className="w-4 h-4" />
-                Directions on Google Maps
-              </a>
+              {mapsUrl && (
+                <a
+                  href={mapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full inline-flex items-center justify-center gap-2 border border-slate-200 text-slate-700 font-medium text-sm px-4 py-2.5 rounded-xl hover:bg-slate-50 transition"
+                >
+                  <MapPin className="w-4 h-4" />
+                  Directions on Google Maps
+                </a>
+              )}
 
               <a
                 href={provider.source_url}

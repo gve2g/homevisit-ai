@@ -1,14 +1,20 @@
 import { useState } from "react";
 import { Building2, CheckCircle2, ShieldCheck, X } from "lucide-react";
-import type { ClaimPayload, CountryCode } from "../types/provider";
+import type { ClaimPayload, CountryCode, InquiryType } from "../types/provider";
 import { getRegionsByCountry } from "../data/regions";
+import { trackEvent } from "../utils/analytics";
 
 interface AgencyFormFieldsProps {
   compact?: boolean;
   onClose?: () => void;
+  navigate?: (to: string) => void;
 }
 
-export function AgencyFormFields({ compact = false, onClose }: AgencyFormFieldsProps) {
+export function AgencyFormFields({
+  compact = false,
+  onClose,
+  navigate,
+}: AgencyFormFieldsProps) {
   const [form, setForm] = useState<ClaimPayload>({
     inquiryType: "featured_placement",
     companyName: "",
@@ -21,17 +27,26 @@ export function AgencyFormFields({ compact = false, onClose }: AgencyFormFieldsP
     website: "",
     ccnOrLicense: "",
     notes: "",
-    noPhiConfirmed: true,
+    noPhiConfirmed: false,
     companyFax: "",
   });
 
   const [submitting, setSubmitting] = useState(false);
   const [status, setStatus] = useState<{ ok: boolean; message: string } | null>(null);
 
-  const regions = getRegionsByCountry(form.country);
+  const regions = getRegionsByCountry(form.country || "US");
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
+    if (!form.noPhiConfirmed) {
+      setStatus({
+        ok: false,
+        message:
+          "Please tick the confirmation box confirming that your submission contains no patient or protected health information (PHI).",
+      });
+      return;
+    }
+
     setSubmitting(true);
     setStatus(null);
 
@@ -43,6 +58,7 @@ export function AgencyFormFields({ compact = false, onClose }: AgencyFormFieldsP
       });
       const data = await res.json();
       if (res.ok && data.ok) {
+        trackEvent("Inquiry Submitted", { type: form.inquiryType });
         setStatus({ ok: true, message: data.message });
         setForm({
           inquiryType: form.inquiryType,
@@ -56,7 +72,7 @@ export function AgencyFormFields({ compact = false, onClose }: AgencyFormFieldsP
           website: "",
           ccnOrLicense: "",
           notes: "",
-          noPhiConfirmed: true,
+          noPhiConfirmed: false,
           companyFax: "",
         });
       } else {
@@ -68,7 +84,7 @@ export function AgencyFormFields({ compact = false, onClose }: AgencyFormFieldsP
     } catch {
       setStatus({
         ok: false,
-        message: "Network error submitting form. Please try again in a moment.",
+        message: "Network error submitting form. Your details were kept below — please try again.",
       });
     } finally {
       setSubmitting(false);
@@ -95,12 +111,22 @@ export function AgencyFormFields({ compact = false, onClose }: AgencyFormFieldsP
         <label className="block text-xs font-semibold text-slate-700 mb-1">Inquiry Type</label>
         <select
           value={form.inquiryType}
-          onChange={(e) =>
+          onChange={(e) => {
+            const next = e.target.value as InquiryType;
+            if (next === "Acquire homevisit.ai") {
+              onClose?.();
+              if (navigate) {
+                navigate("/acquire");
+              } else {
+                window.location.href = "/acquire";
+              }
+              return;
+            }
             setForm({
               ...form,
-              inquiryType: e.target.value as ClaimPayload["inquiryType"],
-            })
-          }
+              inquiryType: next,
+            });
+          }}
           className="w-full border border-slate-300 rounded-xl px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"
         >
           <option value="featured_placement">
@@ -108,6 +134,7 @@ export function AgencyFormFields({ compact = false, onClose }: AgencyFormFieldsP
           </option>
           <option value="new_listing">Submit a New Canadian / Private-Pay Listing</option>
           <option value="update_listing">Request a Listing Correction</option>
+          <option value="Acquire homevisit.ai">Acquire homevisit.ai</option>
         </select>
       </div>
 
@@ -258,7 +285,7 @@ export function AgencyFormFields({ compact = false, onClose }: AgencyFormFieldsP
         <input
           type="checkbox"
           required
-          checked={form.noPhiConfirmed}
+          checked={Boolean(form.noPhiConfirmed)}
           onChange={(e) => setForm({ ...form, noPhiConfirmed: e.target.checked })}
           className="mt-0.5 rounded border-slate-300 text-teal-700 focus:ring-teal-600"
         />
@@ -303,7 +330,15 @@ export function AgencyFormFields({ compact = false, onClose }: AgencyFormFieldsP
   );
 }
 
-export function ClaimModal({ open, onClose }: { open: boolean; onClose: () => void }) {
+export function ClaimModal({
+  open,
+  onClose,
+  navigate,
+}: {
+  open: boolean;
+  onClose: () => void;
+  navigate: (to: string) => void;
+}) {
   if (!open) return null;
   return (
     <div
@@ -329,13 +364,13 @@ export function ClaimModal({ open, onClose }: { open: boolean; onClose: () => vo
             <X className="w-5 h-5" />
           </button>
         </div>
-        <AgencyFormFields compact onClose={onClose} />
+        <AgencyFormFields compact onClose={onClose} navigate={navigate} />
       </div>
     </div>
   );
 }
 
-export function ForAgenciesView() {
+export function ForAgenciesView({ navigate }: { navigate: (to: string) => void }) {
   return (
     <main className="max-w-5xl mx-auto px-4 sm:px-6 py-10 space-y-8">
       <section className="bg-gradient-to-br from-slate-900 to-teal-950 text-white rounded-3xl p-8 sm:p-10">
@@ -361,7 +396,7 @@ export function ForAgenciesView() {
               "Fixed monthly regional sponsorship — zero per-lead or per-patient referral fees.",
               "Clearly badged 'Sponsored' placement pinned above organic regional listings.",
               "Direct phone & website links — families contact your intake team directly.",
-              "Free standard inclusion for all US Medicare-certified agencies (synced from CMS) and verified Canadian providers.",
+              "Free standard inclusion for all US Medicare-certified agencies (synced from CMS) and listed Canadian providers.",
             ].map((item) => (
               <div key={item} className="flex items-start gap-2.5 text-xs text-slate-600 leading-relaxed">
                 <CheckCircle2 className="w-4 h-4 text-teal-600 shrink-0 mt-0.5" />
@@ -389,7 +424,7 @@ export function ForAgenciesView() {
             Request flat-fee sponsored availability for your state or province, add a Canadian
             private-pay agency, or submit a data correction.
           </p>
-          <AgencyFormFields />
+          <AgencyFormFields navigate={navigate} />
         </div>
       </div>
     </main>

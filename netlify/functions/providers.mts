@@ -260,11 +260,11 @@ export function filterCanadaProviders(params: {
     } else if (sort === "public_first") {
       const r = certRank(a, true) - certRank(b, true);
       if (r !== 0) return r;
-    } else if (sort === "recommended") {
-      // Private-Pay & Accredited Non-Profit agencies first; Provincial Health intake is also shown in top callout
+    } else if (sort === "private_first") {
       const r = certRank(a, false) - certRank(b, false);
       if (r !== 0) return r;
     }
+    // Default ("recommended" and "name_asc"): neutral alphabetical A-Z
     return a.name.localeCompare(b.name);
   });
 
@@ -381,7 +381,7 @@ export default async (req: Request, _context: Context) => {
       );
     }
 
-    // US live CMS Provider Data Catalog query
+    // US CMS Provider Data Catalog query
     const sponsoredIds = getSponsoredUsIds();
     const conditions: CmsCondition[] = [];
 

@@ -12,8 +12,16 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Public Health Authority",
     "coverage_area": "Calgary & Surrounding Rural Zone",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Palliative Care", "Physiotherapy", "Occupational Therapy"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Palliative Care",
+      "Physiotherapy",
+      "Occupational Therapy"
+    ],
     "quality_rating": null,
     "source_url": "https://www.albertahealthservices.ca/",
     "notes": "Community Care Access intake for publicly funded AHS home care services in the Calgary Zone.",
@@ -32,8 +40,16 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Public Health Authority",
     "coverage_area": "Edmonton Metro & Surrounding Zone",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Palliative Care", "Respite Care", "Occupational Therapy"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Palliative Care",
+      "Respite Care",
+      "Occupational Therapy"
+    ],
     "quality_rating": null,
     "source_url": "https://www.albertahealthservices.ca/",
     "notes": "Continuing Care Access Line for Edmonton Zone home care assessments and self-managed care inquiries.",
@@ -52,8 +68,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Provider",
     "coverage_area": "Calgary & Southern Alberta",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.bayshore.ca/",
     "website": "https://www.bayshore.ca/",
@@ -73,8 +97,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Provider",
     "coverage_area": "Edmonton & Northern Alberta",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Palliative Care", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Palliative Care",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.bayshore.ca/",
     "website": "https://www.bayshore.ca/",
@@ -93,8 +125,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Calgary Metro (North & South Calgary)",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.homeinstead.ca/",
     "website": "https://www.homeinstead.ca/",
@@ -113,8 +153,15 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Edmonton, St. Albert & Sherwood Park",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.homeinstead.ca/",
     "website": "https://www.homeinstead.ca/",
@@ -133,8 +180,17 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Agency",
     "coverage_area": "Calgary, Cochrane, Airdrie & Okotoks",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery", "Palliative Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.rightathomecanada.com/",
     "website": "https://www.rightathomecanada.com/",
@@ -153,8 +209,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Agency",
     "coverage_area": "Greater Edmonton Area",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.rightathomecanada.com/",
     "website": "https://www.rightathomecanada.com/",
@@ -174,8 +238,17 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Franchise Network",
     "coverage_area": "Calgary & Surrounding Communities",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Respite Care", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.nursenextdoor.com/",
     "website": "https://www.nursenextdoor.com/",
@@ -195,8 +268,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Franchise Network",
     "coverage_area": "Edmonton Metro",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.nursenextdoor.com/",
     "website": "https://www.nursenextdoor.com/",
@@ -215,8 +296,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Healthcare Network",
     "coverage_area": "Calgary & Southern Alberta",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Physiotherapy", "Occupational Therapy", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Physiotherapy",
+      "Occupational Therapy",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://cbihomehealth.ca/",
     "website": "https://cbihomehealth.ca/",
@@ -235,8 +324,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Healthcare Network",
     "coverage_area": "Edmonton & Northern Alberta",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Physiotherapy", "Occupational Therapy", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Physiotherapy",
+      "Occupational Therapy",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://cbihomehealth.ca/",
     "website": "https://cbihomehealth.ca/",
@@ -256,8 +353,16 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Public Health Authority",
     "coverage_area": "Vancouver, North Shore, Richmond, Sea-to-Sky & Sunshine Coast",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Occupational Therapy", "Physiotherapy", "Palliative Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Occupational Therapy",
+      "Physiotherapy",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.vch.ca/en/service/home-and-community-care",
     "notes": "Publicly subsidized home health nursing, home support, and case management for BC MSP residents in Vancouver Coastal Health.",
@@ -275,8 +380,17 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Public Health Authority",
     "coverage_area": "Burnaby, Surrey, New Westminster, Tri-Cities, Langley & Fraser Valley",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Physiotherapy", "Occupational Therapy", "Palliative Care", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Physiotherapy",
+      "Occupational Therapy",
+      "Palliative Care",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.fraserhealth.ca/Service-Directory/Services/home-and-community-care",
     "notes": "Central intake line open 7 days a week for publicly subsidized home health care across Fraser Health.",
@@ -295,8 +409,16 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Public Health Authority",
     "coverage_area": "Greater Victoria & Vancouver Island",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Physiotherapy", "Occupational Therapy", "Palliative Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Physiotherapy",
+      "Occupational Therapy",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.islandhealth.ca/our-services/home-care-services",
     "notes": "Public home care access line covering South, Central (1-877-734-4101), and North Island (1-866-928-4988).",
@@ -314,8 +436,16 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Public Health Authority",
     "coverage_area": "Okanagan, Thompson Cariboo, Kootenays & Shuswap",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Physiotherapy", "Occupational Therapy", "Palliative Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Physiotherapy",
+      "Occupational Therapy",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.interiorhealth.ca/",
     "notes": "Single toll-free central intake connecting Interior BC residents with community nursing and home support.",
@@ -334,8 +464,15 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Public Health Authority",
     "coverage_area": "Northern British Columbia",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Palliative Care", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Palliative Care",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.northernhealth.ca/",
     "notes": "Regional administration and community health centre coordination for Northern BC home care.",
@@ -353,8 +490,17 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Franchise Network",
     "coverage_area": "Vancouver, Kitsilano, Westside & Downtown",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery", "Respite Care", "Nursing"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery",
+      "Respite Care",
+      "Nursing"
+    ],
     "quality_rating": null,
     "source_url": "https://www.nursenextdoor.com/",
     "website": "https://www.nursenextdoor.com/",
@@ -373,8 +519,17 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Provider",
     "coverage_area": "Lower Mainland, Vancouver Island & Okanagan",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery", "Palliative Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.bayshore.ca/",
     "website": "https://www.bayshore.ca/",
@@ -393,8 +548,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Vancouver, Richmond & Burnaby",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.comfortkeepers.ca/",
     "website": "https://www.comfortkeepers.ca/",
@@ -413,8 +576,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "North Vancouver, West Vancouver & Sea-to-Sky",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.comfortkeepers.ca/",
     "website": "https://www.comfortkeepers.ca/",
@@ -433,8 +604,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Surrey, White Rock, South Surrey, Langley & Delta",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.comfortkeepers.ca/",
     "website": "https://www.comfortkeepers.ca/",
@@ -453,8 +632,15 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Coquitlam, Port Coquitlam, Port Moody & New Westminster",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.comfortkeepers.ca/",
     "website": "https://www.comfortkeepers.ca/",
@@ -473,8 +659,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Greater Victoria, Saanich, Oak Bay & Sidney",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.comfortkeepers.ca/",
     "website": "https://www.comfortkeepers.ca/",
@@ -493,8 +687,15 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Kelowna, West Kelowna, Vernon & Penticton",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.comfortkeepers.ca/",
     "website": "https://www.comfortkeepers.ca/",
@@ -513,8 +714,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Vancouver & Surrounding Neighbourhoods",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.homeinstead.ca/",
     "website": "https://www.homeinstead.ca/",
@@ -533,8 +742,15 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Burnaby, New Westminster & Tri-Cities",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.homeinstead.ca/",
     "website": "https://www.homeinstead.ca/",
@@ -545,16 +761,24 @@
     "provider_id": "CA-BC-016",
     "name": "Home Instead — White Rock, Surrey & Langley",
     "country": "CA",
-    "street_address": "White Rock & South Surrey Regional Office",
-    "city": "Surrey",
+    "street_address": "15240 Thrift Ave, Suite 102A",
+    "city": "White Rock",
     "state_province": "BC",
-    "postal_code": "V4A 1A1",
-    "phone": "778-545-0303",
+    "postal_code": "V4B 2L1",
+    "phone": "604-541-3386",
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "White Rock, South Surrey, Surrey & Langley",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.homeinstead.ca/",
     "website": "https://www.homeinstead.ca/",
@@ -573,8 +797,15 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Greater Victoria, Saanich & Westshore",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.homeinstead.ca/",
     "website": "https://www.homeinstead.ca/",
@@ -593,8 +824,15 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Kelowna, West Kelowna & Lake Country",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.homeinstead.ca/",
     "website": "https://www.homeinstead.ca/",
@@ -613,8 +851,17 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Agency",
     "coverage_area": "Vancouver, North Shore, Burnaby, Richmond & Surrey",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery", "Palliative Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.rightathomecanada.com/",
     "website": "https://www.rightathomecanada.com/",
@@ -633,8 +880,17 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Agency",
     "coverage_area": "Victoria, Saanich, Oak Bay & Sidney",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery", "Palliative Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.rightathomecanada.com/",
     "website": "https://www.rightathomecanada.com/",
@@ -653,8 +909,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Agency",
     "coverage_area": "Kelowna, West Kelowna & Central Okanagan",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.rightathomecanada.com/",
     "website": "https://www.rightathomecanada.com/",
@@ -673,8 +937,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Vancouver Westside, Downtown, Richmond & Burnaby",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.seniorhelpers.ca/",
     "website": "https://www.seniorhelpers.ca/",
@@ -693,8 +965,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Greater Victoria & Southern Vancouver Island",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.seniorhelpers.ca/",
     "website": "https://www.seniorhelpers.ca/",
@@ -713,8 +993,15 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Kelowna & Okanagan Valley",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.seniorhelpers.ca/",
     "website": "https://www.seniorhelpers.ca/",
@@ -734,8 +1021,17 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private BC Home Care Agency",
     "coverage_area": "Metro Vancouver, Fraser Valley & Comox Valley",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Palliative Care", "Post-Op Recovery", "Companionship"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Palliative Care",
+      "Post-Op Recovery",
+      "Companionship"
+    ],
     "quality_rating": null,
     "source_url": "https://classiclifecare.ca/",
     "website": "https://classiclifecare.ca/",
@@ -755,8 +1051,17 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private BC Home Care Agency",
     "coverage_area": "North Vancouver, West Vancouver, Vancouver & Fraser Valley",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery", "Palliative Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.herohomecare.ca/",
     "website": "https://www.herohomecare.ca/",
@@ -775,8 +1080,17 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private BC Home Care Agency",
     "coverage_area": "North Vancouver & West Vancouver",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Palliative Care", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Palliative Care",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.shylohomehealthcare.ca/",
     "website": "https://www.shylohomehealthcare.ca/",
@@ -795,8 +1109,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private BC Home Care Agency",
     "coverage_area": "Vancouver & Richmond",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Palliative Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.shylohomehealthcare.ca/",
     "website": "https://www.shylohomehealthcare.ca/",
@@ -815,8 +1137,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private BC Home Care Agency",
     "coverage_area": "Burnaby, New Westminster & Tri-Cities",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.shylohomehealthcare.ca/",
     "website": "https://www.shylohomehealthcare.ca/",
@@ -836,8 +1166,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Franchise Network",
     "coverage_area": "South Surrey, White Rock, Surrey & Langley",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://justlikefamily.ca/",
     "website": "https://justlikefamily.ca/",
@@ -857,8 +1195,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Franchise Network",
     "coverage_area": "Burnaby & New Westminster",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://justlikefamily.ca/",
     "website": "https://justlikefamily.ca/",
@@ -878,8 +1224,15 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Franchise Network",
     "coverage_area": "Richmond, Ladner, Tsawwassen & Delta",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://justlikefamily.ca/",
     "website": "https://justlikefamily.ca/",
@@ -899,8 +1252,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Franchise Network",
     "coverage_area": "Langford, Westshore & Greater Victoria",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://justlikefamily.ca/",
     "website": "https://justlikefamily.ca/",
@@ -920,8 +1281,15 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Franchise Network",
     "coverage_area": "Chilliwack, Abbotsford & Eastern Fraser Valley",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://justlikefamily.ca/",
     "website": "https://justlikefamily.ca/",
@@ -932,17 +1300,25 @@
     "provider_id": "CA-BC-035",
     "name": "Nurse Next Door — North Vancouver",
     "country": "CA",
-    "street_address": "North Shore Care Team",
+    "street_address": "",
     "city": "North Vancouver",
     "state_province": "BC",
-    "postal_code": "V7M 1A1",
+    "postal_code": "",
     "phone": "778-262-2620",
     "toll_free_phone": "1-877-588-8609",
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Franchise Network",
     "coverage_area": "North Vancouver & West Vancouver",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.nursenextdoor.com/",
     "website": "https://www.nursenextdoor.com/",
@@ -953,17 +1329,25 @@
     "provider_id": "CA-BC-036",
     "name": "Nurse Next Door — Surrey & White Rock",
     "country": "CA",
-    "street_address": "Surrey & White Rock Care Team",
+    "street_address": "",
     "city": "Surrey",
     "state_province": "BC",
-    "postal_code": "V3S 1A1",
+    "postal_code": "",
     "phone": "604-330-9930",
     "toll_free_phone": "1-877-588-8609",
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Franchise Network",
     "coverage_area": "Surrey, South Surrey, White Rock & Delta",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.nursenextdoor.com/",
     "website": "https://www.nursenextdoor.com/",
@@ -974,17 +1358,26 @@
     "provider_id": "CA-BC-037",
     "name": "Nurse Next Door — Victoria",
     "country": "CA",
-    "street_address": "Greater Victoria Care Team",
+    "street_address": "",
     "city": "Victoria",
     "state_province": "BC",
-    "postal_code": "V8W 1A1",
+    "postal_code": "",
     "phone": "250-590-5519",
     "toll_free_phone": "1-877-588-8609",
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Franchise Network",
     "coverage_area": "Victoria, Saanich, Sidney & Westshore",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Respite Care", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.nursenextdoor.com/",
     "website": "https://www.nursenextdoor.com/",
@@ -995,17 +1388,25 @@
     "provider_id": "CA-BC-038",
     "name": "Nurse Next Door — Nanaimo",
     "country": "CA",
-    "street_address": "Central Vancouver Island Care Team",
+    "street_address": "",
     "city": "Nanaimo",
     "state_province": "BC",
-    "postal_code": "V9R 1A1",
+    "postal_code": "",
     "phone": "250-667-0190",
     "toll_free_phone": "1-877-588-8609",
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Franchise Network",
     "coverage_area": "Nanaimo, Parksville, Qualicum Beach & Ladysmith",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.nursenextdoor.com/",
     "website": "https://www.nursenextdoor.com/",
@@ -1025,8 +1426,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Franchise Network",
     "coverage_area": "Kelowna, West Kelowna & Okanagan Valley",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.nursenextdoor.com/",
     "website": "https://www.nursenextdoor.com/",
@@ -1045,8 +1454,17 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private BC Home Care Agency",
     "coverage_area": "Lower Mainland, Fraser Valley & Victoria",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery", "Palliative Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.careathomeservices.ca/",
     "website": "https://www.careathomeservices.ca/",
@@ -1065,8 +1483,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private BC Home Care Agency",
     "coverage_area": "Victoria, Nanaimo & Vancouver Island",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Respite Care", "Palliative Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Respite Care",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://pacificcoasthealthservices.ca/",
     "website": "https://pacificcoasthealthservices.ca/",
@@ -1085,11 +1511,18 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private BC Home Care Agency",
     "coverage_area": "Greater Victoria & Saanich Peninsula",
-    "languages": ["English"],
-    "services": ["Personal Support", "Companionship", "Dementia Care", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Companionship",
+      "Dementia Care",
+      "Respite Care"
+    ],
     "quality_rating": null,
-    "source_url": "https://careandcompany.ca/",
-    "website": "https://careandcompany.ca/",
+    "source_url": "https://careandcompanygroup.ca/",
+    "website": "https://careandcompanygroup.ca/",
     "notes": "Private senior home care, companionship, and wheelchair-accessible transportation in Victoria.",
     "is_sponsored": false
   },
@@ -1105,11 +1538,18 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private BC Home Care Agency",
     "coverage_area": "Vancouver, Burnaby & Lower Mainland",
-    "languages": ["English"],
-    "services": ["Personal Support", "Companionship", "Dementia Care", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Companionship",
+      "Dementia Care",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
-    "source_url": "https://abchomesupport.ca/",
-    "website": "https://abchomesupport.ca/",
+    "source_url": "https://www.abchomesupport.com/",
+    "website": "https://www.abchomesupport.com/",
     "notes": "Private in-home support, personal care, and companionship across Metro Vancouver.",
     "is_sponsored": false
   },
@@ -1117,16 +1557,24 @@
     "provider_id": "CA-BC-044",
     "name": "Qualicare — Greater Vancouver",
     "country": "CA",
-    "street_address": "Greater Vancouver Nurse-Managed Care",
+    "street_address": "1639 E 58th Ave",
     "city": "Vancouver",
     "state_province": "BC",
-    "postal_code": "V6B 1A1",
-    "phone": "778-897-3100",
+    "postal_code": "V5P 2C1",
+    "phone": "778-652-8426",
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Agency",
     "coverage_area": "Vancouver, North Shore, Burnaby & Richmond",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Palliative Care", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Palliative Care",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.qualicare.com/",
     "website": "https://www.qualicare.com/",
@@ -1145,8 +1593,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Agency",
     "coverage_area": "Kelowna & Central Okanagan",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.qualicare.com/",
     "website": "https://www.qualicare.com/",
@@ -1157,16 +1613,24 @@
     "provider_id": "CA-BC-046",
     "name": "Peridot Home Care — Surrey & Lower Mainland",
     "country": "CA",
-    "street_address": "Lower Mainland Regional Dispatch",
+    "street_address": "5460 152 St, Suite 205",
     "city": "Surrey",
     "state_province": "BC",
-    "postal_code": "V3T 1A1",
+    "postal_code": "V3S 5J9",
     "phone": "236-499-9919",
     "certification_type": "Private-Pay",
     "ownership_type": "Private BC Home Care Agency",
     "coverage_area": "Surrey, Vancouver, Burnaby, Richmond, Coquitlam, Langley & Abbotsford",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://peridothomecare.ca/",
     "website": "https://peridothomecare.ca/",
@@ -1185,8 +1649,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Healthcare Network",
     "coverage_area": "North Vancouver, West Vancouver & Metro Vancouver",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Post-Op Recovery", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Post-Op Recovery",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://cbihomehealth.ca/",
     "website": "https://cbihomehealth.ca/",
@@ -1205,8 +1677,14 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Franchise Network",
     "coverage_area": "Vancouver, Surrey, Victoria & BC Communities",
-    "languages": ["English"],
-    "services": ["Companionship", "Personal Support", "Dementia Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Companionship",
+      "Personal Support",
+      "Dementia Care"
+    ],
     "quality_rating": null,
     "source_url": "https://drivingmissdaisy.ca/",
     "website": "https://drivingmissdaisy.ca/",
@@ -1225,8 +1703,15 @@
     "certification_type": "Accredited Non-Profit",
     "ownership_type": "BC Non-Profit Society",
     "coverage_area": "Greater Vancouver & Lower Mainland",
-    "languages": ["English"],
-    "services": ["Personal Support", "Nursing", "Respite Care", "Companionship"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Nursing",
+      "Respite Care",
+      "Companionship"
+    ],
     "quality_rating": null,
     "source_url": "https://www.gvcss.bc.ca/",
     "website": "https://www.gvcss.bc.ca/",
@@ -1245,8 +1730,14 @@
     "certification_type": "Accredited Non-Profit",
     "ownership_type": "BC Non-Profit Society",
     "coverage_area": "Greater Victoria & Saanich Peninsula",
-    "languages": ["English"],
-    "services": ["Personal Support", "Companionship", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://beaconcs.ca/",
     "website": "https://beaconcs.ca/",
@@ -1265,8 +1756,18 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Public Health Authority",
     "coverage_area": "Winnipeg Health Region",
-    "languages": ["English", "French"],
-    "services": ["Nursing", "Personal Support", "Occupational Therapy", "Physiotherapy", "Respite Care", "Palliative Care"],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Occupational Therapy",
+      "Physiotherapy",
+      "Respite Care",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://wrha.mb.ca/home-care/",
     "notes": "Manitoba's universal publicly funded home care program; assessed based on clinical need with no user fee for approved public care.",
@@ -1285,8 +1786,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Provider",
     "coverage_area": "Winnipeg & Manitoba",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.bayshore.ca/",
     "website": "https://www.bayshore.ca/",
@@ -1305,8 +1814,15 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Greater Winnipeg",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.homeinstead.ca/",
     "website": "https://www.homeinstead.ca/",
@@ -1326,8 +1842,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Healthcare Network",
     "coverage_area": "Winnipeg & Surrounding Communities",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Post-Op Recovery", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Post-Op Recovery",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://cbihomehealth.ca/",
     "website": "https://cbihomehealth.ca/",
@@ -1346,8 +1870,17 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Public Health Authority",
     "coverage_area": "Province-wide (New Brunswick)",
-    "languages": ["English", "French"],
-    "services": ["Nursing", "Physiotherapy", "Occupational Therapy", "Palliative Care", "Post-Op Recovery"],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "services": [
+      "Nursing",
+      "Physiotherapy",
+      "Occupational Therapy",
+      "Palliative Care",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://extramuralnb.ca/",
     "notes": "New Brunswick's publicly funded 'hospital without walls' delivering bilingual clinical home healthcare across all regions.",
@@ -1357,16 +1890,24 @@
     "provider_id": "CA-NB-002",
     "name": "Comfort Keepers — Moncton & Southeastern NB",
     "country": "CA",
-    "street_address": "Moncton Regional Home Care Office",
+    "street_address": "",
     "city": "Moncton",
     "state_province": "NB",
-    "postal_code": "E1C 1A1",
+    "postal_code": "",
     "phone": "1-866-363-0072",
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Moncton, Dieppe, Riverview & Southeastern NB",
-    "languages": ["English", "French"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.comfortkeepers.ca/",
     "website": "https://www.comfortkeepers.ca/",
@@ -1385,8 +1926,15 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Public Health Authority",
     "coverage_area": "Eastern-Urban Zone & Newfoundland and Labrador",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Respite Care", "Palliative Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Respite Care",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.gov.nl.ca/hcs/",
     "notes": "Provincial Home Support Program intake for seniors and adults with disabilities (adult disability intake: 709-752-4717).",
@@ -1396,16 +1944,24 @@
     "provider_id": "CA-NL-002",
     "name": "Nurse Next Door — St. John's",
     "country": "CA",
-    "street_address": "St. John's Care Team",
+    "street_address": "",
     "city": "St. John's",
     "state_province": "NL",
-    "postal_code": "A1C 1A1",
+    "postal_code": "",
     "phone": "1-877-588-8609",
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Franchise Network",
     "coverage_area": "St. John's, Mount Pearl & Avalon Peninsula",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.nursenextdoor.com/",
     "website": "https://www.nursenextdoor.com/",
@@ -1424,8 +1980,16 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Public Health Authority",
     "coverage_area": "Province-wide (Nova Scotia)",
-    "languages": ["English", "French"],
-    "services": ["Nursing", "Personal Support", "Palliative Care", "Respite Care"],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Palliative Care",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.nshealth.ca/continuing-care",
     "notes": "Single provincial toll-free intake line for home nursing, home support, caregiver respite, and long-term care assessments across Nova Scotia.",
@@ -1443,8 +2007,16 @@
     "certification_type": "Accredited Non-Profit",
     "ownership_type": "Registered Charity",
     "coverage_area": "Halifax Regional Municipality & Nova Scotia",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Companionship", "Respite Care", "Palliative Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Companionship",
+      "Respite Care",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://von.ca/",
     "website": "https://von.ca/",
@@ -1463,8 +2035,16 @@
     "certification_type": "Accredited Non-Profit",
     "ownership_type": "Not-for-Profit Continuing Care Organization",
     "coverage_area": "Halifax Regional Municipality",
-    "languages": ["English"],
-    "services": ["Personal Support", "Nursing", "Dementia Care", "Respite Care", "Palliative Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Nursing",
+      "Dementia Care",
+      "Respite Care",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://northwood.care/",
     "website": "https://northwood.care/",
@@ -1484,8 +2064,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Provider",
     "coverage_area": "Halifax, Dartmouth, Bedford & Nova Scotia",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.bayshore.ca/",
     "website": "https://www.bayshore.ca/",
@@ -1504,8 +2092,15 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Halifax, Dartmouth, Bedford & Sackville",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.homeinstead.ca/",
     "website": "https://www.homeinstead.ca/",
@@ -1524,8 +2119,16 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Territorial Health Authority",
     "coverage_area": "Yellowknife & NWT Communities",
-    "languages": ["English", "French"],
-    "services": ["Nursing", "Personal Support", "Palliative Care", "Respite Care"],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Palliative Care",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.hss.gov.nt.ca/en/services/home-and-community-care",
     "notes": "Territorial Seniors & Continuing Care services coordinating home care across NWT regional health authorities.",
@@ -1543,8 +2146,17 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Territorial Health Authority",
     "coverage_area": "Iqaluit & Nunavut Communities",
-    "languages": ["English", "French", "Inuktitut"],
-    "services": ["Nursing", "Personal Support", "Respite Care", "Palliative Care"],
+    "languages": [
+      "English",
+      "French",
+      "Inuktitut"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Respite Care",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.gov.nu.ca/en/health/home-community-and-continuing-care",
     "notes": "Territorial Home & Continuing Care coordination working alongside local community health centres across Nunavut.",
@@ -1563,8 +2175,17 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Public Health Authority",
     "coverage_area": "Toronto Central",
-    "languages": ["English", "French"],
-    "services": ["Nursing", "Personal Support", "Physiotherapy", "Occupational Therapy", "Palliative Care"],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Physiotherapy",
+      "Occupational Therapy",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://ontariohealthathome.ca/",
     "notes": "Publicly funded home and community care intake for OHIP-insured residents in Toronto Central. Self-referral available.",
@@ -1583,8 +2204,17 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Public Health Authority",
     "coverage_area": "Ottawa & Eastern Ontario (Champlain)",
-    "languages": ["English", "French"],
-    "services": ["Nursing", "Personal Support", "Physiotherapy", "Occupational Therapy", "Respite Care"],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Physiotherapy",
+      "Occupational Therapy",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://ontariohealthathome.ca/",
     "notes": "Bilingual public home health coordination serving Ottawa, Renfrew County, Prescott-Russell, and Stormont-Dundas-Glengarry.",
@@ -1603,8 +2233,17 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Public Health Authority",
     "coverage_area": "Hamilton, Niagara, Haldimand, Brant & Burlington",
-    "languages": ["English", "French"],
-    "services": ["Nursing", "Personal Support", "Physiotherapy", "Occupational Therapy", "Palliative Care"],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Physiotherapy",
+      "Occupational Therapy",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://ontariohealthathome.ca/",
     "notes": "Regional public care coordination office for home care assessments and long-term care placement.",
@@ -1623,8 +2262,16 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Public Health Authority",
     "coverage_area": "London, Middlesex, Elgin, Oxford, Perth, Huron, Grey & Bruce",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Physiotherapy", "Occupational Therapy", "Palliative Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Physiotherapy",
+      "Occupational Therapy",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://ontariohealthathome.ca/",
     "notes": "Publicly funded home care coordination across Southwestern Ontario.",
@@ -1643,8 +2290,17 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Public Health Authority",
     "coverage_area": "Mississauga, Oakville, Milton, Halton Hills & South Etobicoke",
-    "languages": ["English", "French"],
-    "services": ["Nursing", "Personal Support", "Physiotherapy", "Occupational Therapy", "Respite Care"],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Physiotherapy",
+      "Occupational Therapy",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://ontariohealthathome.ca/",
     "notes": "Regional OHIP home care assessment and coordination office.",
@@ -1662,8 +2318,18 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Provider",
     "coverage_area": "Greater Toronto Area & Ontario-wide",
-    "languages": ["English", "French"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery", "Palliative Care"],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.bayshore.ca/",
     "website": "https://www.bayshore.ca/",
@@ -1683,8 +2349,18 @@
     "certification_type": "Accredited Non-Profit",
     "ownership_type": "Not-for-Profit Social Enterprise",
     "coverage_area": "Ontario-wide",
-    "languages": ["English", "French"],
-    "services": ["Nursing", "Personal Support", "Physiotherapy", "Occupational Therapy", "Palliative Care", "Post-Op Recovery"],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Physiotherapy",
+      "Occupational Therapy",
+      "Palliative Care",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.sehc.com/",
     "website": "https://www.sehc.com/",
@@ -1703,8 +2379,17 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Healthcare Network",
     "coverage_area": "Greater Toronto Area",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Physiotherapy", "Occupational Therapy", "Post-Op Recovery", "Dementia Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Physiotherapy",
+      "Occupational Therapy",
+      "Post-Op Recovery",
+      "Dementia Care"
+    ],
     "quality_rating": null,
     "source_url": "https://cbihomehealth.ca/",
     "website": "https://cbihomehealth.ca/",
@@ -1723,8 +2408,18 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Healthcare Network",
     "coverage_area": "Ontario Regional Branches",
-    "languages": ["English", "French"],
-    "services": ["Nursing", "Personal Support", "Physiotherapy", "Occupational Therapy", "Respite Care", "Companionship"],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Physiotherapy",
+      "Occupational Therapy",
+      "Respite Care",
+      "Companionship"
+    ],
     "quality_rating": null,
     "source_url": "https://www.paramed.com/",
     "website": "https://www.paramed.com/",
@@ -1743,8 +2438,17 @@
     "certification_type": "Accredited Non-Profit",
     "ownership_type": "Registered Charity",
     "coverage_area": "Ontario & Nova Scotia Communities",
-    "languages": ["English", "French"],
-    "services": ["Nursing", "Personal Support", "Respite Care", "Palliative Care", "Companionship"],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Respite Care",
+      "Palliative Care",
+      "Companionship"
+    ],
     "quality_rating": null,
     "source_url": "https://von.ca/",
     "website": "https://von.ca/",
@@ -1763,8 +2467,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Ontario Provider",
     "coverage_area": "Greater Toronto Area",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Palliative Care", "Companionship", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Palliative Care",
+      "Companionship",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.spectrumhealthcare.com/",
     "website": "https://www.spectrumhealthcare.com/",
@@ -1783,8 +2495,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Ontario Provider",
     "coverage_area": "Mississauga, Brampton & Peel Region",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Palliative Care", "Companionship", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Palliative Care",
+      "Companionship",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.spectrumhealthcare.com/",
     "website": "https://www.spectrumhealthcare.com/",
@@ -1803,8 +2523,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Ontario Provider",
     "coverage_area": "Toronto, North York, Etobicoke & Mississauga",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Palliative Care", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Palliative Care",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.eldercarehomehealth.com/",
     "website": "https://www.eldercarehomehealth.com/",
@@ -1824,8 +2552,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Agency",
     "coverage_area": "Toronto & North York",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.rightathomecanada.com/",
     "website": "https://www.rightathomecanada.com/",
@@ -1844,8 +2580,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Agency",
     "coverage_area": "Burlington, Oakville, Hamilton & Halton",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.rightathomecanada.com/",
     "website": "https://www.rightathomecanada.com/",
@@ -1864,8 +2608,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Toronto & Greater Toronto Area",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.comfortkeepers.ca/",
     "website": "https://www.comfortkeepers.ca/",
@@ -1884,8 +2636,15 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Kitchener-Waterloo, Cambridge, Guelph & Hamilton",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.comfortkeepers.ca/",
     "website": "https://www.comfortkeepers.ca/",
@@ -1904,8 +2663,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Ottawa, Kanata, Nepean & Eastern Ontario",
-    "languages": ["English", "French"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.comfortkeepers.ca/",
     "website": "https://www.comfortkeepers.ca/",
@@ -1924,8 +2691,15 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Toronto, Etobicoke & West GTA",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.homeinstead.ca/",
     "website": "https://www.homeinstead.ca/",
@@ -1944,8 +2718,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Ottawa & Surrounding Communities",
-    "languages": ["English", "French"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.homeinstead.ca/",
     "website": "https://www.homeinstead.ca/",
@@ -1964,8 +2746,15 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Hamilton, Ancaster, Dundas & Stoney Creek",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.homeinstead.ca/",
     "website": "https://www.homeinstead.ca/",
@@ -1984,8 +2773,15 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "London & Middlesex County",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.homeinstead.ca/",
     "website": "https://www.homeinstead.ca/",
@@ -2004,8 +2800,15 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Waterloo, Kitchener & Cambridge",
-    "languages": ["English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.homeinstead.ca/",
     "website": "https://www.homeinstead.ca/",
@@ -2025,8 +2828,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Ontario Provider",
     "coverage_area": "Toronto & Greater Toronto Area",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Physiotherapy", "Occupational Therapy", "Palliative Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Physiotherapy",
+      "Occupational Therapy",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.carepartners.ca/",
     "website": "https://www.carepartners.ca/",
@@ -2046,8 +2857,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Ontario Provider",
     "coverage_area": "Waterloo, Kitchener, Guelph & Southwestern Ontario",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Physiotherapy", "Occupational Therapy", "Palliative Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Physiotherapy",
+      "Occupational Therapy",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.carepartners.ca/",
     "website": "https://www.carepartners.ca/",
@@ -2067,8 +2886,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Ontario Healthcare Provider",
     "coverage_area": "GTA, Peel, Halton & Ontario Regions",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Physiotherapy", "Occupational Therapy", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Physiotherapy",
+      "Occupational Therapy",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.closingthegap.ca/",
     "website": "https://www.closingthegap.ca/",
@@ -2087,8 +2914,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Franchise Network",
     "coverage_area": "Oakville, Burlington, Mississauga & Peel/Halton",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.retireathome.com/",
     "website": "https://www.retireathome.com/",
@@ -2099,16 +2934,25 @@
     "provider_id": "CA-ON-028",
     "name": "Retire-At-Home Services — Ottawa",
     "country": "CA",
-    "street_address": "Ottawa Regional Care Office",
+    "street_address": "1704 Carling Ave, Suite 100",
     "city": "Ottawa",
     "state_province": "ON",
-    "postal_code": "K1Z 1A1",
+    "postal_code": "K2A 1C7",
     "phone": "613-798-5111",
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Franchise Network",
     "coverage_area": "Ottawa & Eastern Ontario",
-    "languages": ["English", "French"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Respite Care"],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.retireathome.com/",
     "website": "https://www.retireathome.com/",
@@ -2127,8 +2971,18 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Public Health Authority",
     "coverage_area": "Province-wide (Prince Edward Island)",
-    "languages": ["English", "French"],
-    "services": ["Nursing", "Personal Support", "Occupational Therapy", "Physiotherapy", "Palliative Care", "Respite Care"],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Occupational Therapy",
+      "Physiotherapy",
+      "Palliative Care",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.princeedwardisland.ca/en/information/health-pei/home-care-program",
     "notes": "Publicly funded home care for PEI Health Card holders. Self-referrals and family referrals accepted.",
@@ -2147,8 +3001,17 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Public Health Authority (CIUSSS)",
     "coverage_area": "Notre-Dame-de-Grâce / West-Central Montreal",
-    "languages": ["French", "English"],
-    "services": ["Nursing", "Personal Support", "Occupational Therapy", "Physiotherapy", "Palliative Care"],
+    "languages": [
+      "French",
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Occupational Therapy",
+      "Physiotherapy",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.quebec.ca/en/health",
     "notes": "Public CLSC entry point for RAMQ-covered home support (Soutien à domicile). Dial 811 Option 2 (Info-Social) anywhere in Quebec to locate your local CLSC.",
@@ -2166,8 +3029,17 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Public Health Authority",
     "coverage_area": "Province-wide (Quebec)",
-    "languages": ["French", "English"],
-    "services": ["Nursing", "Personal Support", "Respite Care", "Occupational Therapy", "Palliative Care"],
+    "languages": [
+      "French",
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Respite Care",
+      "Occupational Therapy",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.quebec.ca/en/health/finding-a-resource/info-sante-811",
     "notes": "24/7 provincial health and social navigation line connecting Quebec residents to local CLSC home care teams.",
@@ -2185,8 +3057,17 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Provider",
     "coverage_area": "Greater Montreal & Quebec",
-    "languages": ["French", "English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery"],
+    "languages": [
+      "French",
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.bayshore.ca/",
     "website": "https://www.bayshore.ca/",
@@ -2197,16 +3078,25 @@
     "provider_id": "CA-QC-004",
     "name": "Bien Chez Soi — Montréal (Ahuntsic & Outremont)",
     "country": "CA",
-    "street_address": "Montréal Regional Branches",
+    "street_address": "",
     "city": "Montreal",
     "state_province": "QC",
-    "postal_code": "H2C 1A1",
+    "postal_code": "",
     "phone": "514-437-8811",
     "certification_type": "Private-Pay",
     "ownership_type": "Private Quebec Home Care Network",
     "coverage_area": "Montreal, Outremont, Ahuntsic, West Island & Laval",
-    "languages": ["French", "English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care", "Post-Op Recovery"],
+    "languages": [
+      "French",
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.bienchezsoi.ca/",
     "website": "https://www.bienchezsoi.ca/",
@@ -2217,16 +3107,24 @@
     "provider_id": "CA-QC-005",
     "name": "Bien Chez Soi — Québec",
     "country": "CA",
-    "street_address": "Québec Regional Branch",
+    "street_address": "",
     "city": "Quebec City",
     "state_province": "QC",
-    "postal_code": "G1R 1A1",
+    "postal_code": "",
     "phone": "581-201-2421",
     "certification_type": "Private-Pay",
     "ownership_type": "Private Quebec Home Care Network",
     "coverage_area": "Quebec City & Lévis",
-    "languages": ["French"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care", "Post-Op Recovery"],
+    "languages": [
+      "French"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.bienchezsoi.ca/",
     "website": "https://www.bienchezsoi.ca/",
@@ -2245,8 +3143,17 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Quebec Home Care Agency",
     "coverage_area": "Montreal, Westmount, Laval & North/South Shores",
-    "languages": ["French", "English"],
-    "services": ["Nursing", "Personal Support", "Palliative Care", "Post-Op Recovery", "Dementia Care"],
+    "languages": [
+      "French",
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Palliative Care",
+      "Post-Op Recovery",
+      "Dementia Care"
+    ],
     "quality_rating": null,
     "source_url": "https://montrealsoinsadomicile.ca/",
     "website": "https://montrealsoinsadomicile.ca/",
@@ -2265,8 +3172,17 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Quebec Home Care Agency",
     "coverage_area": "Saint-Laurent, Montreal & Laval",
-    "languages": ["French", "English"],
-    "services": ["Nursing", "Personal Support", "Companionship", "Post-Op Recovery", "Respite Care"],
+    "languages": [
+      "French",
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Companionship",
+      "Post-Op Recovery",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://soinsalamaison.com/",
     "website": "https://soinsalamaison.com/",
@@ -2285,8 +3201,17 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Home Care Franchise",
     "coverage_area": "Greater Montreal",
-    "languages": ["French", "English"],
-    "services": ["Personal Support", "Dementia Care", "Companionship", "Respite Care", "Palliative Care"],
+    "languages": [
+      "French",
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Respite Care",
+      "Palliative Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.comfortkeepers.ca/",
     "website": "https://www.comfortkeepers.ca/",
@@ -2306,8 +3231,15 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Quebec Senior Care Organization",
     "coverage_area": "Montreal, Quebec & Ontario",
-    "languages": ["French", "English"],
-    "services": ["Personal Support", "Companionship", "Respite Care"],
+    "languages": [
+      "French",
+      "English"
+    ],
+    "services": [
+      "Personal Support",
+      "Companionship",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://visavie.com/",
     "website": "https://visavie.com/",
@@ -2327,8 +3259,16 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Public Health Authority",
     "coverage_area": "Saskatoon & Central Saskatchewan",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Palliative Care", "Physiotherapy", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Palliative Care",
+      "Physiotherapy",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.saskhealthauthority.ca/",
     "notes": "Publicly coordinated home care intake for Saskatoon and area. Dial 811 HealthLine for province-wide navigation.",
@@ -2347,8 +3287,16 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Public Health Authority",
     "coverage_area": "Regina & Southern Saskatchewan",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Palliative Care", "Occupational Therapy", "Respite Care"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Palliative Care",
+      "Occupational Therapy",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://www.saskhealthauthority.ca/",
     "notes": "Publicly coordinated home care intake for Regina and surrounding communities.",
@@ -2367,8 +3315,16 @@
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Provider",
     "coverage_area": "Saskatoon & Central Saskatchewan",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.bayshore.ca/",
     "website": "https://www.bayshore.ca/",
@@ -2379,16 +3335,24 @@
     "provider_id": "CA-SK-004",
     "name": "Nurse Next Door — Saskatoon & Regina",
     "country": "CA",
-    "street_address": "Saskatchewan Care Team",
+    "street_address": "",
     "city": "Saskatoon",
     "state_province": "SK",
-    "postal_code": "S7K 1A1",
+    "postal_code": "",
     "phone": "1-877-588-8609",
     "certification_type": "Private-Pay",
     "ownership_type": "Private Canadian Franchise Network",
     "coverage_area": "Saskatoon, Regina & Surrounding Areas",
-    "languages": ["English"],
-    "services": ["Nursing", "Personal Support", "Dementia Care", "Companionship", "Post-Op Recovery"],
+    "languages": [
+      "English"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Dementia Care",
+      "Companionship",
+      "Post-Op Recovery"
+    ],
     "quality_rating": null,
     "source_url": "https://www.nursenextdoor.com/",
     "website": "https://www.nursenextdoor.com/",
@@ -2408,8 +3372,18 @@
     "certification_type": "Provincial Health",
     "ownership_type": "Territorial Health Authority",
     "coverage_area": "Whitehorse & Yukon Communities",
-    "languages": ["English", "French"],
-    "services": ["Nursing", "Personal Support", "Occupational Therapy", "Physiotherapy", "Palliative Care", "Respite Care"],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "services": [
+      "Nursing",
+      "Personal Support",
+      "Occupational Therapy",
+      "Physiotherapy",
+      "Palliative Care",
+      "Respite Care"
+    ],
     "quality_rating": null,
     "source_url": "https://yukon.ca/en/health-and-wellness/home-care/learn-about-home-care-program",
     "notes": "Publicly funded nursing, home support, and therapy services across the Yukon territory.",

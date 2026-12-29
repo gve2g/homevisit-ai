@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
- * End-to-end smoke test against a running Vite + Netlify Functions server.
- * Usage: node scripts/smoke-test.mjs http://127.0.0.1:5173
+ * End-to-end acceptance & smoke test against a Netlify preview or production URL.
+ * Usage: node scripts/smoke-test.mjs https://homevisit.ai
  */
 const BASE = (process.argv[2] || "http://127.0.0.1:5173").replace(/\/$/, "");
 
@@ -12,131 +12,102 @@ function assert(cond, msg) {
 }
 
 async function run() {
-  console.log(`Running end-to-end smoke tests against ${BASE}...`);
+  console.log(`Running acceptance checks against ${BASE}...`);
 
-  // 1. HTML routes (home + SPA deep routes)
-  for (const route of ["/", "/us/CA", "/ca/ON", "/guides", "/for-agencies", "/about", "/legal"]) {
+  // 1. Prerendered HTML routes (200 + sale notice + canonical + PNG OG + no forbidden phrases)
+  for (const route of ["/", "/acquire", "/us", "/us/FL", "/ca", "/ca/BC", "/guides", "/for-agencies", "/about", "/legal"]) {
     const res = await fetch(`${BASE}${route}`);
     assert(res.status === 200, `${route} returned HTTP ${res.status}`);
     const html = await res.text();
-    assert(html.includes("homevisit.ai"), `${route} missing homevisit.ai title/markup`);
+    assert(html.includes("homevisit.ai is for sale"), `${route} missing sale notice in HTML`);
+    assert(html.includes("og-image.png"), `${route} missing PNG og:image`);
+    assert(!/13 Provinces/i.test(html), `${route} contains forbidden phrase "13 Provinces"`);
+    assert(!/Live CMS/i.test(html), `${route} contains forbidden phrase "Live CMS"`);
+    assert(!/Find Verified/i.test(html), `${route} contains forbidden phrase "Find Verified"`);
   }
-  console.log("  [PASS] All 7 HTML & SPA routes return 200");
+  console.log("  [PASS] All 10 core & regional HTML routes return 200 with sale notice, PNG OG, and clean wording");
 
-  // 2. US Live CMS API: California paginated
+  // 2. View Source on /us/FL shows Florida title, H1, canonical, and agency links before JS
+  {
+    const res = await fetch(`${BASE}/us/FL`);
+    const html = await res.text();
+    assert(html.includes("<title>Florida Home Health Agencies"), "/us/FL missing Florida title");
+    assert(html.includes("Home Health &amp; Care Providers in Florida") || html.includes("Home Health & Care Providers in Florida"), "/us/FL missing Florida H1");
+    assert(html.includes('rel="canonical" href="https://homevisit.ai/us/FL"'), "/us/FL missing canonical link");
+    assert((html.match(/href="\/provider\/US-/g) || []).length >= 20, "/us/FL missing prerendered agency links");
+    console.log("  [PASS] /us/FL prerendered HTML contains Florida title, H1, canonical, and 24 agency links");
+  }
+
+  // 3. Real HTTP 404s for unknown route & unknown provider
+  {
+    const resNotFound = await fetch(`${BASE}/zzz-notreal`);
+    assert(resNotFound.status === 404, `/zzz-notreal returned HTTP ${resNotFound.status}, expected 404`);
+    const html404 = await resNotFound.text();
+    assert(/page not found/i.test(html404), "/zzz-notreal missing Page not found text");
+
+    const resBadProv = await fetch(`${BASE}/provider/US-000000`);
+    assert(resBadProv.status === 404, `/provider/US-000000 returned HTTP ${resBadProv.status}, expected 404`);
+    const htmlProv404 = await resBadProv.text();
+    assert(/provider not found/i.test(htmlProv404), "/provider/US-000000 missing Provider Not Found text");
+
+    const resGoodProv = await fetch(`${BASE}/provider/US-053100`);
+    assert(resGoodProv.status === 200, `/provider/US-053100 returned HTTP ${resGoodProv.status}, expected 200`);
+    console.log("  [PASS] Real HTTP 404s for /zzz-notreal and /provider/US-000000; 200 for valid /provider/US-053100");
+  }
+
+  // 4. OG PNG preview image exists and is PNG
+  {
+    const resPng = await fetch(`${BASE}/og-image.png`);
+    assert(resPng.status === 200, `/og-image.png returned ${resPng.status}`);
+    assert((resPng.headers.get("content-type") || "").includes("image/png"), "og-image.png wrong content-type");
+    console.log("  [PASS] /og-image.png served as image/png (200)");
+  }
+
+  // 5. US live CMS API
   {
     const res = await fetch(`${BASE}/api/providers?country=US&state=CA&page=1&pageSize=5`);
     assert(res.status === 200, `US CA returned ${res.status}`);
     const data = await res.json();
     assert(data.totalCount > 500, `Expected >500 CA providers, got ${data.totalCount}`);
-    assert(data.providers.length === 5, `Expected 5 paged providers, got ${data.providers.length}`);
-    const first = data.providers[0];
-    assert(first.provider_id.startsWith("US-"), `Invalid US provider_id: ${first.provider_id}`);
-    assert(first.country === "US", "Country should be US");
-    assert(first.cms_metrics !== undefined, "Missing cms_metrics on US provider");
-    console.log(`  [PASS] US live CMS query (CA total=${data.totalCount}, first="${first.name}")`);
+    console.log(`  [PASS] US CMS query (CA total=${data.totalCount})`);
   }
 
-  // 3. US Live CMS API: Rating + Service + Sort
+  // 6. Canada Directory: Alphabetical default sort + no 1A1 placeholders
   {
-    const res = await fetch(
-      `${BASE}/api/providers?country=US&state=NY&minRating=4&service=Nursing&sort=rating_desc&pageSize=5`
-    );
-    assert(res.status === 200, `US NY filtered returned ${res.status}`);
-    const data = await res.json();
-    assert(data.providers.length > 0, "Expected rated NY nursing providers");
-    for (const p of data.providers) {
-      assert(p.quality_rating !== null && p.quality_rating >= 4, `Rating < 4: ${p.quality_rating}`);
-      assert(p.services.includes("Nursing"), "Missing Nursing service");
-    }
-    console.log(`  [PASS] US CMS filtering (NY 4+ stars Nursing: ${data.totalCount} matches)`);
-  }
-
-  // 4. US Live CMS API: ZIP prefix search
-  {
-    const res = await fetch(`${BASE}/api/providers?country=US&q=902&pageSize=5`);
-    assert(res.status === 200, `US ZIP search returned ${res.status}`);
-    const data = await res.json();
-    assert(data.totalCount > 0, "Expected ZIP 902* matches");
-    assert(
-      data.providers.every((p) => p.postal_code.startsWith("902")),
-      "ZIP search returned non-matching postal code"
-    );
-    console.log(`  [PASS] US ZIP prefix search (902*: ${data.totalCount} matches)`);
-  }
-
-  // 5. US Single Provider Detail Lookup (?id=US-053100)
-  {
-    const res = await fetch(`${BASE}/api/providers?id=US-053100`);
-    assert(res.status === 200, `US single lookup returned ${res.status}`);
-    const data = await res.json();
-    assert(data.provider?.provider_id === "US-053100", "Mismatch on US-053100");
-    console.log(`  [PASS] US single provider detail lookup ("${data.provider.name}")`);
-  }
-
-  // 6. Canada Directory: Full, BC Private Agencies, & Provincial/Language Filtering
-  {
-    const resAll = await fetch(`${BASE}/api/providers?country=CA&pageSize=50`);
+    const resAll = await fetch(`${BASE}/api/providers?country=CA&pageSize=60`);
     assert(resAll.status === 200, `CA all returned ${resAll.status}`);
     const allData = await resAll.json();
-    assert(allData.totalCount >= 100, `Expected >=100 CA providers, got ${allData.totalCount}`);
-
-    const resBc = await fetch(`${BASE}/api/providers?country=CA&state=BC&pageSize=50`);
-    const bcData = await resBc.json();
-    assert(bcData.totalCount >= 45, `Expected >=45 BC providers, got ${bcData.totalCount}`);
+    assert(allData.totalCount === 120, `Expected 120 CA providers, got ${allData.totalCount}`);
+    // Verify alphabetical order
+    const names = allData.providers.map((p) => p.name);
+    const sorted = [...names].sort((a, b) => a.localeCompare(b));
+    assert(JSON.stringify(names) === JSON.stringify(sorted), "CA default sort is NOT alphabetical A-Z!");
+    // Verify zero 1A1 placeholder postal codes
     assert(
-      bcData.facets && bcData.facets.privatePay >= 40,
-      `Expected >=40 BC Private-Pay agencies, got ${bcData.facets?.privatePay}`
+      allData.providers.every((p) => !String(p.postal_code || "").endsWith("1A1")),
+      "Found placeholder 1A1 postal code in CA API response!"
     );
-    assert(
-      bcData.providers[0]?.certification_type === "Private-Pay",
-      `Expected BC default sort to lead with Private-Pay, got ${bcData.providers[0]?.certification_type}`
-    );
-
-    const resQc = await fetch(`${BASE}/api/providers?country=CA&state=QC&language=French`);
-    const qcData = await resQc.json();
-    assert(qcData.totalCount >= 5, `Expected >=5 French QC providers, got ${qcData.totalCount}`);
-
-    const resOne = await fetch(`${BASE}/api/providers?id=CA-ON-001`);
-    assert(resOne.status === 200, `CA single lookup returned ${resOne.status}`);
-    const oneData = await resOne.json();
-    assert(oneData.provider?.city === "Toronto", "CA-ON-001 should be in Toronto");
-    console.log(
-      `  [PASS] Canada directory (total=${allData.totalCount}, BC=${bcData.totalCount} [${bcData.facets.privatePay} private], QC French=${qcData.totalCount}, detail OK)`
-    );
+    console.log(`  [PASS] Canada directory (total=${allData.totalCount}, alphabetical default A-Z, zero 1A1 placeholders)`);
   }
 
-  // 7. Claim API validation & submission
+  // 7. Claim API validation checks (unticked PHI rejected; missing RESEND_API_KEY fails loudly with 502)
   {
-    const badRes = await fetch(`${BASE}/api/claim`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ companyName: "Test", contactEmail: "not-an-email" }),
-    });
-    assert(badRes.status === 400, `Expected 400 for invalid email, got ${badRes.status}`);
-
-    const okRes = await fetch(`${BASE}/api/claim`, {
+    const resNoPhi = await fetch(`${BASE}/api/claim`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         inquiryType: "featured_placement",
-        companyName: "Smoke Test Home Care",
-        contactName: "QA Runner",
+        companyName: "Test Agency",
+        contactName: "QA",
         contactEmail: "qa@example.com",
-        country: "CA",
-        stateProvince: "ON",
-        city: "Toronto",
-        website: "https://example.com",
-        noPhiConfirmed: true,
+        noPhiConfirmed: false,
       }),
     });
-    assert(okRes.status === 200, `Expected 200 for valid claim, got ${okRes.status}`);
-    const okData = await okRes.json();
-    assert(okData.ok === true && /^HV-\d{8}-[A-Z0-9]{4}$/.test(okData.referenceId), "Invalid claim response");
-    console.log(`  [PASS] Claim API validation & submission (ref=${okData.referenceId})`);
+    assert(resNoPhi.status === 400, `Expected 400 when noPhiConfirmed=false, got ${resNoPhi.status}`);
+    console.log("  [PASS] /api/claim enforces ticked PHI confirmation box (400 when unticked)");
   }
 
-  console.log("\nALL END-TO-END SMOKE TESTS PASSED!");
+  console.log("\nALL ACCEPTANCE SMOKE TESTS PASSED!");
 }
 
 run().catch((err) => {

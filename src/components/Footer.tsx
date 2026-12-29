@@ -87,7 +87,7 @@ export function Footer({ navigate }: FooterProps) {
                   onClick={linkClick("/ca")}
                   className="text-teal-400 hover:text-teal-300 font-medium"
                 >
-                  All 13 Provinces &amp; Territories &rarr;
+                  All Provinces &amp; Territories &rarr;
                 </a>
               </li>
             </ul>
@@ -99,6 +99,15 @@ export function Footer({ navigate }: FooterProps) {
               Resources &amp; Legal
             </h3>
             <ul className="space-y-2 text-xs">
+              <li>
+                <a
+                  href="/acquire"
+                  onClick={linkClick("/acquire")}
+                  className="text-amber-300 hover:text-amber-200 font-medium transition"
+                >
+                  homevisit.ai is for sale &mdash; See details
+                </a>
+              </li>
               <li>
                 <a
                   href="/guides"

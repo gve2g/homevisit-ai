@@ -62,19 +62,28 @@ export interface ProvidersApiResponse {
   details?: string;
 }
 
+export type InquiryType =
+  | "featured_placement"
+  | "new_listing"
+  | "update_listing"
+  | "acquire_domain"
+  | "Acquire homevisit.ai";
+
 export interface ClaimPayload {
-  inquiryType: "featured_placement" | "new_listing" | "update_listing";
-  companyName: string;
+  inquiryType: InquiryType;
+  companyName?: string;
   contactName: string;
   contactEmail: string;
   phone?: string;
-  country: CountryCode;
-  stateProvince: string;
+  country?: CountryCode;
+  stateProvince?: string;
   city?: string;
   website?: string;
   ccnOrLicense?: string;
+  offerUsd?: string;
   services?: string[];
   notes?: string;
-  noPhiConfirmed: boolean;
+  message?: string;
+  noPhiConfirmed?: boolean;
   companyFax?: string; // honeypot
 }

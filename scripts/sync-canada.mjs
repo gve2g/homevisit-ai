@@ -114,9 +114,16 @@ function run() {
     }
     seenIds.add(r.provider_id);
 
-    const postal = normalizePostalCode(r.postal_code);
-    if (!/^[A-Z]\d[A-Z] \d[A-Z]\d$/.test(postal)) {
-      errors.push(`[${label}] Invalid Canadian postal code: "${r.postal_code}".`);
+    const postal = r.postal_code ? normalizePostalCode(r.postal_code) : "";
+    if (postal) {
+      if (!/^[A-Z]\d[A-Z] \d[A-Z]\d$/.test(postal)) {
+        errors.push(`[${label}] Invalid Canadian postal code: "${r.postal_code}".`);
+      }
+      if (postal.endsWith(" 1A1")) {
+        errors.push(`[${label}] Placeholder postal code ending in 1A1 is not allowed: "${postal}".`);
+      }
+    } else if (!r.coverage_area) {
+      errors.push(`[${label}] Service-area-only record without postal_code must provide coverage_area.`);
     }
 
     const clean = {

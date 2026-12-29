@@ -29,11 +29,12 @@ export function AboutView({ navigate }: { navigate: (to: string) => void }) {
 
         <div className="bg-white rounded-2xl border border-slate-200 p-6 space-y-2.5">
           <RefreshCw className="w-6 h-6 text-emerald-700" />
-          <h2 className="font-bold text-slate-900">Canadian Registry Coverage</h2>
+          <h2 className="font-bold text-slate-900">Canadian Coverage</h2>
           <p className="text-sm text-slate-600 leading-relaxed">
             Canadian listings index official provincial and territorial public home care intake
-            programs across all 13 jurisdictions alongside accredited non-profit and private-pay
-            home care organizations, validated and deduplicated via automated schema checks.
+            programs across all 10 provinces and 3 territories alongside accredited non-profit and
+            private-pay home care organizations, validated and deduplicated via automated schema
+            checks.
           </p>
         </div>
       </section>
@@ -115,9 +116,19 @@ export function LegalView() {
           never transmitted to our servers.
         </p>
         <p>
-          <strong>Business Inquiries:</strong> Information voluntarily submitted through the Agency
-          Submission form (business name, business contact email, phone, and website) is used
-          solely to respond to directory listing or flat-fee sponsorship inquiries.
+          <strong>Analytics:</strong> We use{" "}
+          <strong>Plausible Analytics</strong>, a privacy-friendly, cookie-free analytics service,
+          to measure aggregate pageviews (including visits to <code>/acquire</code>), outbound
+          clicks to the domain listing, and form submission counts. Plausible does not use cookies,
+          cross-site tracking, or collect personally identifiable information.
+        </p>
+        <p>
+          <strong>Business &amp; Acquisition Inquiries:</strong> Information voluntarily submitted
+          through the Agency Submission form (business name, contact name, email, phone, and
+          website) or the <code>/acquire</code> domain inquiry form (name, email, optional company,
+          optional offer amount, and message) is delivered via email solely so Greg can respond to
+          your directory, sponsorship, or domain acquisition inquiry. We do not sell or broker
+          submitted inquiry details.
         </p>
       </section>
 

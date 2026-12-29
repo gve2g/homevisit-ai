@@ -5,10 +5,12 @@ import { getRegionInfo } from "../data/regions";
 export type AppRoute =
   | { page: "directory"; country: CountryCode; region: string }
   | { page: "provider"; providerId: string }
+  | { page: "acquire" }
   | { page: "guides" }
   | { page: "for-agencies" }
   | { page: "about" }
-  | { page: "legal" };
+  | { page: "legal" }
+  | { page: "not-found"; path: string };
 
 export function parseRoute(pathname: string): AppRoute {
   const clean = pathname.replace(/\/+$/, "") || "/";
@@ -20,26 +22,37 @@ export function parseRoute(pathname: string): AppRoute {
 
   const first = parts[0].toLowerCase();
 
-  if (first === "us") {
-    const region = parts[1] ? parts[1].toUpperCase() : "";
-    return { page: "directory", country: "US", region };
+  if (first === "us" && parts.length <= 2) {
+    if (!parts[1]) return { page: "directory", country: "US", region: "" };
+    const region = parts[1].toUpperCase();
+    if (getRegionInfo("US", region)) {
+      return { page: "directory", country: "US", region };
+    }
+    return { page: "not-found", path: clean };
   }
 
-  if (first === "ca") {
-    const region = parts[1] ? parts[1].toUpperCase() : "";
-    return { page: "directory", country: "CA", region };
+  if (first === "ca" && parts.length <= 2) {
+    if (!parts[1]) return { page: "directory", country: "CA", region: "" };
+    const region = parts[1].toUpperCase();
+    if (getRegionInfo("CA", region)) {
+      return { page: "directory", country: "CA", region };
+    }
+    return { page: "not-found", path: clean };
   }
 
-  if (first === "provider" && parts[1]) {
+  if (first === "provider" && parts.length === 2 && parts[1]) {
     return { page: "provider", providerId: decodeURIComponent(parts[1]) };
   }
 
-  if (first === "guides") return { page: "guides" };
-  if (first === "for-agencies") return { page: "for-agencies" };
-  if (first === "about") return { page: "about" };
-  if (first === "legal") return { page: "legal" };
+  if (parts.length === 1) {
+    if (first === "acquire") return { page: "acquire" };
+    if (first === "guides") return { page: "guides" };
+    if (first === "for-agencies") return { page: "for-agencies" };
+    if (first === "about") return { page: "about" };
+    if (first === "legal") return { page: "legal" };
+  }
 
-  return { page: "directory", country: "US", region: "" };
+  return { page: "not-found", path: clean };
 }
 
 export function buildDirectoryPath(country: CountryCode, region?: string): string {
@@ -66,11 +79,12 @@ export function useRoute() {
 
   const route = parseRoute(pathname);
 
-  // Keep page <title> and <meta name="description"> synced with route
+  // Keep <title>, <meta name="description">, and <link rel="canonical"> synced with route
   useEffect(() => {
     let title = "homevisit.ai — US & Canada Home Health & Care Directory";
     let description =
-      "Search 12,400+ Medicare-certified US home health agencies and Canadian provincial & private-pay home care providers across all 50 states and 13 provinces & territories.";
+      "Search 12,400+ Medicare-certified US home health agencies and Canadian provincial & private-pay home care providers across all 50 states and 10 provinces and 3 territories.";
+    let canonicalPath = pathname === "/" ? "/" : pathname.replace(/\/+$/, "");
 
     if (route.page === "directory") {
       const regionInfo = route.region ? getRegionInfo(route.country, route.region) : undefined;
@@ -79,18 +93,22 @@ export function useRoute() {
           ? `${regionInfo.name} Home Health Agencies — Medicare-Certified | homevisit.ai`
           : "United States Home Health Directory — 12,400+ CMS Agencies | homevisit.ai";
         description = regionInfo
-          ? `Compare Medicare-certified home health agencies in ${regionInfo.name} using live CMS quality ratings, nursing & therapy services, and official Care Compare links.`
-          : "Search live Medicare-certified home health care agencies across all 50 US states & DC with CMS quality star ratings and clinical outcome metrics.";
+          ? `Compare Medicare-certified home health agencies in ${regionInfo.name} using CMS quality ratings, nursing & therapy services, and official Care Compare links.`
+          : "Search Medicare-certified home health care agencies across all 50 US states & DC with CMS quality star ratings and clinical outcome metrics.";
       } else {
         title = regionInfo
           ? `${regionInfo.name} Home Care Directory — Public & Private-Pay | homevisit.ai`
-          : "Canada Home Care Directory — All 13 Provinces & Territories | homevisit.ai";
+          : "Canada Home Care Directory — All Provinces & Territories | homevisit.ai";
         description = regionInfo
           ? `Find provincial home care intake offices, non-profit visiting nurses, and private-pay home care agencies in ${regionInfo.name}, Canada.`
-          : "Browse provincial public home care programs and private-pay home care providers across all 13 Canadian provinces and territories.";
+          : "Browse provincial public home care programs and private-pay home care providers across all 10 provinces and 3 territories of Canada.";
       }
     } else if (route.page === "provider") {
       title = `Provider Profile (${route.providerId}) | homevisit.ai`;
+    } else if (route.page === "acquire") {
+      title = "homevisit.ai is for sale — Acquire Domain & Directory | homevisit.ai";
+      description =
+        "Acquire the homevisit.ai domain, directory source code, and compiled Canadian home care provider list. View the listing on Afternic or send an inquiry.";
     } else if (route.page === "guides") {
       title = "US & Canada Home Care Guides — Medicare & Provincial Care | homevisit.ai";
       description =
@@ -103,6 +121,9 @@ export function useRoute() {
       title = "About & Data Methodology | homevisit.ai";
     } else if (route.page === "legal") {
       title = "Legal Disclaimers, Privacy Policy & Terms | homevisit.ai";
+    } else if (route.page === "not-found") {
+      title = "Page Not Found | homevisit.ai";
+      canonicalPath = "";
     }
 
     document.title = title;
@@ -110,7 +131,11 @@ export function useRoute() {
     if (metaDesc) {
       metaDesc.setAttribute("content", description);
     }
-  }, [route]);
+    const canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical && canonicalPath) {
+      canonical.setAttribute("href", `https://homevisit.ai${canonicalPath}`);
+    }
+  }, [route, pathname]);
 
   return { route, pathname, navigate };
 }

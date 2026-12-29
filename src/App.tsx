@@ -3,14 +3,17 @@ import { Scale } from "lucide-react";
 import type { Provider } from "./types/provider";
 import { useRoute } from "./hooks/useRoute";
 import { useSavedProviders } from "./hooks/useSavedProviders";
+import { SaleBanner } from "./components/SaleBanner";
 import { Header } from "./components/Header";
 import { Footer } from "./components/Footer";
 import { DirectoryView } from "./components/DirectoryView";
 import { ProviderDetailView } from "./components/ProviderDetailView";
 import { CompareModal } from "./components/CompareModal";
 import { ClaimModal, ForAgenciesView } from "./components/AgencyForm";
+import { AcquireView } from "./components/AcquireView";
 import { GuidesView } from "./components/GuidesView";
 import { AboutView, LegalView } from "./components/InfoPages";
+import { NotFoundView } from "./components/NotFoundView";
 
 export default function App() {
   const { route, navigate } = useRoute();
@@ -44,6 +47,8 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900">
+      <SaleBanner navigate={navigate} />
+
       <Header
         route={route}
         navigate={navigate}
@@ -75,13 +80,17 @@ export default function App() {
           />
         )}
 
+        {route.page === "acquire" && <AcquireView />}
+
         {route.page === "guides" && <GuidesView navigate={navigate} />}
 
-        {route.page === "for-agencies" && <ForAgenciesView />}
+        {route.page === "for-agencies" && <ForAgenciesView navigate={navigate} />}
 
         {route.page === "about" && <AboutView navigate={navigate} />}
 
         {route.page === "legal" && <LegalView />}
+
+        {route.page === "not-found" && <NotFoundView path={route.path} navigate={navigate} />}
       </div>
 
       <Footer navigate={navigate} />
@@ -117,7 +126,11 @@ export default function App() {
         onSelectProvider={handleSelectProvider}
       />
 
-      <ClaimModal open={claimModalOpen} onClose={() => setClaimModalOpen(false)} />
+      <ClaimModal
+        open={claimModalOpen}
+        onClose={() => setClaimModalOpen(false)}
+        navigate={navigate}
+      />
     </div>
   );
 }

@@ -1,16 +1,15 @@
 # homevisit.ai — US & Canada Home Health & Care Directory
 
-An independent, neutral informational directory indexing **12,400+ Medicare-certified US home health agencies** (live via CMS Provider Data Catalog) and **Canadian provincial, accredited non-profit, and private-pay home care providers** across all **50 US states (+ DC & PR)** and **13 Canadian provinces & territories**.
+An independent, neutral informational directory indexing **12,400+ Medicare-certified US home health agencies** (via the public CMS Provider Data Catalog) and **120 Canadian provincial, accredited non-profit, and private-pay home care providers** across all **50 US states (+ DC & PR)** and **10 provinces and 3 territories of Canada**.
 
 ## Key Features
-- **United States Live Directory (`/us`, `/us/:state`)**: Live server-side search, ZIP/city/agency filtering, service filtering, CMS 5-star rating filtering, sorting, and pagination via CMS dataset `6jpm-sxkc`.
-- **Canada Nationwide Directory (`/ca`, `/ca/:province`)**: Verified public provincial/territorial home care intake offices and major accredited home care organizations across all 13 jurisdictions, with provider-type and English/French language filters.
-- **Provider Profile Pages (`/provider/:id`)**: Shareable URLs with full CMS clinical quality outcomes (timely care, mobility, bathing, breathing, medication management, hospital readmission benchmarks), click-to-call, Google Maps directions, and an interactive printable family call checklist.
-- **Side-by-Side Comparison**: Save up to 4 US or Canadian providers locally (`localStorage`) and compare ratings, metrics, services, and contacts in one printable matrix.
-- **US & Canada Care Guides (`/guides`)**: Practical navigation guides for US Medicare home health, Canadian provincial intake, and an 8-point agency vetting checklist.
-- **For Agencies (`/for-agencies`)**: Transparent flat-fee placement inquiry, Canadian listing submission, and listing correction form backed by `/api/claim` with validation, honeypot spam protection, zero-PHI enforcement, and optional webhook forwarding.
-- **Automated Canadian Data Pipeline**: `scripts/sync-canada.mjs` + `.github/workflows/sync-canada.yml` for weekly normalization, postal-code validation, and deduplication.
-- **SEO & Production Ready**: Dynamic route titles & meta descriptions, auto-generated `public/sitemap.xml` (72 URLs), `robots.txt`, custom SVG favicon & OG image, and security/caching headers in `netlify.toml`.
+- **Domain Acquisition (`/acquire`)**: Persistent sale banner across all pages and dedicated acquisition landing page linking to the Afternic listing (`https://www.afternic.com/domain/homevisit.ai`) plus a direct inquiry form emailing `hello@newmanual.ca` with `DOMAIN INQUIRY` subjects and `Reply-To` set to the sender.
+- **United States Directory (`/us`, `/us/:state`)**: Server-side search, ZIP/city/agency filtering, service filtering, CMS 5-star rating filtering, sorting, and pagination via CMS dataset `6jpm-sxkc`.
+- **Canada Nationwide Directory (`/ca`, `/ca/:province`)**: Provincial/territorial public home care intake offices, accredited non-profits, and private-pay home care providers across all 10 provinces and 3 territories, ordered alphabetically A–Z by default with optional private-first/public-first sorting and live category tabs.
+- **Provider Profile Pages (`/provider/:id`)**: Shareable URLs backed by `netlify/functions/provider-page.mts` returning real HTTP 200 for valid agencies and real HTTP 404 for unknown IDs, with full CMS clinical quality outcomes and a printable family call checklist.
+- **Build-Time SEO Prerendering**: All **73 sitemap URLs** plus `404.html` are prerendered at build time with per-page titles, meta descriptions, canonical URLs, 1200×630 PNG social preview (`og-image.png`), H1s, and the first 24 state/province agency listings in raw HTML before JavaScript executes.
+- **Cookie-Free Analytics**: Integrated with **Plausible Analytics** (tracking `/acquire` visits, Afternic clicks, and inquiry submissions without cookies).
+- **Automated Canadian Data Pipeline**: `scripts/sync-canada.mjs` + `.github/workflows/sync-canada.yml` for weekly normalization, postal-code validation (rejecting placeholder `1A1` codes), and deduplication.
 
 ## Local Development
 
@@ -19,32 +18,24 @@ npm install
 npm run dev
 ```
 
-Vite runs with `@netlify/vite-plugin`, serving both the React frontend and the `/api/providers` & `/api/claim` Netlify Functions locally on `http://localhost:5173`.
-
 ## Scripts
 
 | Command | Description |
 | --- | --- |
 | `npm run dev` | Start Vite dev server with Netlify Functions locally |
-| `npm run build` | Validate Canadian data, regenerate sitemap, typecheck, and build `dist/` |
+| `npm run build` | Validate Canadian data, regenerate sitemap, typecheck, build `dist/`, and prerender all 73 pages |
 | `npm run typecheck` | Strict TypeScript check across `src/` and `netlify/functions/` |
-| `npm run check:canada` | Validate `src/data/canadaSeed.json` schema, postal codes, and 13-jurisdiction coverage |
+| `npm run check:canada` | Validate `src/data/canadaSeed.json` schema and 10 provinces + 3 territories coverage |
 | `npm run sync:canada` | Normalize, deduplicate, sort, and save `src/data/canadaSeed.json` |
-| `npm run generate:sitemap` | Regenerate `public/sitemap.xml` |
+| `npm run prerender` | Prerender all 73 sitemap URLs + `404.html` into `dist/` |
+| `npm run smoke` | Run acceptance smoke tests against a preview or production URL |
 
-## Optional Environment Variables (Netlify)
+## Environment Variables (Netlify)
 
-Copy `.env.example` or configure these in **Netlify → Site configuration → Environment variables**:
+Configure in **Netlify → Project configuration → Environment variables** (see `.env.example`):
 
-- `CLAIM_WEBHOOK_URL` — Optional HTTPS webhook (Slack, Zapier, Make, Airtable, CRM) to forward incoming `/api/claim` agency inquiries.
-- `SPONSORED_US_CCNS` — Optional comma-separated list of US CMS Certification Numbers (CCNs) to pin as flat-fee Sponsored listings (e.g., `053100,337001`).
-
-## Deploy to Netlify
-
-1. Push this repository to GitHub (or GitLab / Bitbucket).
-2. In **Netlify**, select **Add new site → Import an existing project**.
-3. Netlify reads `netlify.toml` automatically:
-   - **Build command:** `npm run build`
-   - **Publish directory:** `dist`
-   - **Functions directory:** `netlify/functions`
-4. Connect your custom domain (`homevisit.ai`) and enable HTTPS.
+- `RESEND_API_KEY` — Required for live email delivery from `/api/claim`.
+- `CLAIM_TO_EMAIL` — Recipient inbox (defaults to `hello@newmanual.ca`).
+- `RESEND_FROM_EMAIL` — Verified Resend sender address (defaults to `homevisit.ai <inquiries@homevisit.ai>`).
+- `CLAIM_WEBHOOK_URL` — Optional secondary webhook.
+- `SPONSORED_US_CCNS` — Optional comma-separated US CMS Certification Numbers (CCNs) for flat-fee Sponsored placement.

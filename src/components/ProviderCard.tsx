@@ -38,9 +38,12 @@ export function ProviderCard({
   onToggleSave,
   onViewDetails,
 }: ProviderCardProps) {
-  const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-    `${p.name}, ${p.street_address}, ${p.city}, ${p.state_province} ${p.postal_code}`
-  )}`;
+  const hasStreetAddress = Boolean(p.street_address && p.street_address.trim());
+  const mapsUrl = hasStreetAddress
+    ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+        `${p.name}, ${p.street_address}, ${p.city}, ${p.state_province} ${p.postal_code}`
+      )}`
+    : null;
 
   const timelyCare = p.cms_metrics?.timely_care_pct;
 
@@ -108,26 +111,43 @@ export function ProviderCard({
 
         {/* Location & Contact */}
         <div className="space-y-1.5 text-sm text-slate-600 mb-4">
-          <p className="flex items-start gap-2">
-            <MapPin className="w-4 h-4 text-slate-400 shrink-0 mt-0.5" />
-            <span>
-              {p.street_address ? `${p.street_address}, ` : ""}
-              {p.city}, {p.state_province} {p.postal_code}
-              {" "}
-              <a
-                href={mapsUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-xs text-teal-700 hover:underline whitespace-nowrap"
-              >
-                (Map)
-              </a>
-            </span>
-          </p>
-
-          {p.coverage_area && (
-            <p className="text-xs text-slate-500 pl-6">
-              Service area: {p.coverage_area}
+          {hasStreetAddress ? (
+            <>
+              <p className="flex items-start gap-2">
+                <MapPin className="w-4 h-4 text-slate-400 shrink-0 mt-0.5" />
+                <span>
+                  {p.street_address}, {p.city}, {p.state_province}
+                  {p.postal_code ? ` ${p.postal_code}` : ""}
+                  {mapsUrl && (
+                    <>
+                      {" "}
+                      <a
+                        href={mapsUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-xs text-teal-700 hover:underline whitespace-nowrap"
+                      >
+                        (Map)
+                      </a>
+                    </>
+                  )}
+                </span>
+              </p>
+              {p.coverage_area && (
+                <p className="text-xs text-slate-500 pl-6">
+                  Service area: {p.coverage_area}
+                </p>
+              )}
+            </>
+          ) : (
+            <p className="flex items-start gap-2">
+              <MapPin className="w-4 h-4 text-slate-400 shrink-0 mt-0.5" />
+              <span>
+                <span className="font-medium text-slate-700">Service area only</span>
+                {p.coverage_area
+                  ? ` — ${p.coverage_area}`
+                  : ` — ${p.city}, ${p.state_province}`}
+              </span>
             </p>
           )}
 
