@@ -90,21 +90,13 @@ async function run() {
     console.log(`  [PASS] Canada directory (total=${allData.totalCount}, alphabetical default A-Z, zero 1A1 placeholders)`);
   }
 
-  // 7. Claim API validation checks (unticked PHI rejected; missing RESEND_API_KEY fails loudly with 502)
+  // 7. Netlify Forms registration check (acquire-homevisit & agency-update forms present in HTML)
   {
-    const resNoPhi = await fetch(`${BASE}/api/claim`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        inquiryType: "featured_placement",
-        companyName: "Test Agency",
-        contactName: "QA",
-        contactEmail: "qa@example.com",
-        noPhiConfirmed: false,
-      }),
-    });
-    assert(resNoPhi.status === 400, `Expected 400 when noPhiConfirmed=false, got ${resNoPhi.status}`);
-    console.log("  [PASS] /api/claim enforces ticked PHI confirmation box (400 when unticked)");
+    const resHome = await fetch(`${BASE}/`);
+    const htmlHome = await resHome.text();
+    assert(htmlHome.includes('name="acquire-homevisit"'), "Home HTML missing acquire-homevisit Netlify form");
+    assert(htmlHome.includes('name="agency-update"'), "Home HTML missing agency-update Netlify form");
+    console.log("  [PASS] Netlify Forms registration markup present for acquire-homevisit & agency-update");
   }
 
   console.log("\nALL ACCEPTANCE SMOKE TESTS PASSED!");

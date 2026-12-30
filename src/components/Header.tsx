@@ -127,7 +127,7 @@ export function Header({
             className="inline-flex items-center gap-2 bg-slate-900 text-white text-sm font-medium px-4 py-2 rounded-lg hover:bg-slate-800 transition cursor-pointer"
           >
             <Building2 className="w-4 h-4" />
-            <span>For Agencies</span>
+            <span>Listing Updates</span>
           </button>
         </div>
 
@@ -190,7 +190,7 @@ export function Header({
             onClick={() => go("/for-agencies")}
             className="w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-teal-800 bg-teal-50"
           >
-            List or Feature Your Agency
+            Corrections &amp; Listing Updates
           </button>
         </div>
       )}

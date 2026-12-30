@@ -696,12 +696,11 @@ export function DirectoryView({
         <section className="mt-8 bg-slate-900 text-white rounded-2xl p-6 sm:p-8 flex flex-wrap items-center justify-between gap-6">
           <div className="max-w-2xl">
             <h2 className="text-lg sm:text-xl font-bold mb-1.5">
-              Operate a Home Health or Senior Care Agency in the US or Canada?
+              Spot an Outdated Listing or Broken Link?
             </h2>
             <p className="text-sm text-slate-300 leading-relaxed">
-              Submit a new Canadian private-pay agency, request an informational correction, or
-              inquire about transparent flat-fee featured placement — zero per-lead or referral
-              commissions.
+              Submit a correction for a Canadian listing or flag outdated contact information.
+              This showcase directory does not sell paid placements or broker patient referrals.
             </p>
           </div>
           <div className="flex flex-wrap gap-3">
@@ -710,7 +709,7 @@ export function DirectoryView({
               onClick={() => navigate("/for-agencies")}
               className="px-5 py-2.5 rounded-xl bg-teal-500 text-slate-950 font-semibold text-sm hover:bg-teal-400 transition cursor-pointer"
             >
-              List or Feature Your Agency
+              Corrections &amp; Listing Updates
             </button>
           </div>
         </section>

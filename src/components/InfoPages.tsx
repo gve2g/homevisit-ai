@@ -8,9 +8,20 @@ export function AboutView({ navigate }: { navigate: (to: string) => void }) {
           About homevisit.ai &amp; Data Methodology
         </h1>
         <p className="text-slate-600 text-base leading-relaxed">
-          homevisit.ai is an independent, automated North American directory built to make public
-          home health agency records easier for families, discharge planners, and caregivers to
-          search and compare across the United States and Canada.
+          homevisit.ai is a showcase North American directory built to demonstrate what the
+          domain could be used for, making public home health agency records easier to search
+          and compare across the United States and Canada.
+        </p>
+        <p className="text-sm text-slate-700 bg-slate-100 border border-slate-200 rounded-xl px-4 py-3 leading-relaxed">
+          This site is run by an independent domain owner — not a care provider, healthcare
+          vendor, or publication owned by a company in the field.{" "}
+          <button
+            type="button"
+            onClick={() => navigate("/acquire")}
+            className="font-semibold text-teal-800 underline underline-offset-2 hover:text-teal-950 cursor-pointer"
+          >
+            The domain is for sale.
+          </button>
         </p>
       </section>
 
@@ -42,18 +53,18 @@ export function AboutView({ navigate }: { navigate: (to: string) => void }) {
       <section className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 space-y-4">
         <div className="flex items-center gap-2">
           <Scale className="w-5 h-5 text-teal-700" />
-          <h2 className="text-lg font-bold text-slate-900">Neutral Ordering &amp; Sponsorship Policy</h2>
+          <h2 className="text-lg font-bold text-slate-900">Neutral Ordering &amp; Showcase Scope</h2>
         </div>
         <ul className="space-y-2 text-sm text-slate-600 list-disc pl-5 leading-relaxed">
           <li>
             <strong>Organic Listings:</strong> Ordered neutrally (alphabetically, by city, or by
-            public CMS star rating when selected by the user). We do not sell higher quality scores
-            or suppress negative public metrics.
+            public CMS star rating when selected by the user). Quality scores are never altered
+            or sold.
           </li>
           <li>
-            <strong>Sponsored Placement:</strong> Any paid placement is explicitly labeled with a{" "}
-            <span className="font-semibold text-teal-800">Sponsored</span> badge and priced on a
-            flat-fee basis completely independent of clicks, calls, or patient volume.
+            <strong>No Paid Placements:</strong> Because this site operates as a showcase for the
+            domain rather than an active commercial directory, paid or sponsored listings are not
+            sold.
           </li>
           <li>
             <strong>Zero Patient Data:</strong> Users can search, view profiles, and compare
@@ -123,12 +134,12 @@ export function LegalView() {
           cross-site tracking, or collect personally identifiable information.
         </p>
         <p>
-          <strong>Business &amp; Acquisition Inquiries:</strong> Information voluntarily submitted
-          through the Agency Submission form (business name, contact name, email, phone, and
-          website) or the <code>/acquire</code> domain inquiry form (name, email, optional company,
-          optional offer amount, and message) is delivered via email solely so Greg can respond to
-          your directory, sponsorship, or domain acquisition inquiry. We do not sell or broker
-          submitted inquiry details.
+          <strong>Listing Update &amp; Acquisition Inquiries:</strong> Information voluntarily
+          submitted through the Listing Updates form (business name, contact name, email, phone,
+          and website) or the <code>/acquire</code> domain inquiry form (name, email, optional
+          company, optional offer amount, and message) is collected via Netlify Forms solely so
+          the domain owner can review and respond to your correction or acquisition inquiry. We
+          do not sell or broker submitted inquiry details.
         </p>
       </section>
 

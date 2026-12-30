@@ -21,11 +21,17 @@ export function Footer({ navigate }: FooterProps) {
               homevisit<span className="text-teal-400">.ai</span>
             </div>
             <p className="text-xs text-slate-400 leading-relaxed">
-              An independent, neutral informational directory indexing Medicare-certified US
-              home health agencies and Canadian provincial &amp; private-pay home care programs.
+              This site is a showcase built to show what homevisit.ai could be used for.{" "}
+              <a
+                href="/acquire"
+                onClick={linkClick("/acquire")}
+                className="text-amber-300 hover:text-amber-200 underline underline-offset-2 font-medium"
+              >
+                The domain is for sale.
+              </a>
             </p>
             <p className="text-xs text-slate-500">
-              No referral fees &middot; No patient data collected
+              Informational directory &middot; No patient data collected
             </p>
           </div>
 
@@ -123,7 +129,7 @@ export function Footer({ navigate }: FooterProps) {
                   onClick={linkClick("/for-agencies")}
                   className="text-slate-300 hover:text-teal-300 transition"
                 >
-                  List or Feature Your Agency
+                  Corrections &amp; Listing Updates
                 </a>
               </li>
               <li>
@@ -161,11 +167,11 @@ export function Footer({ navigate }: FooterProps) {
             directly from the public Centers for Medicare &amp; Medicaid Services (CMS) Provider
             Data Catalog (data.cms.gov) and does not imply endorsement by CMS, Medicare, or HHS
             (42 U.S.C. &sect; 1320b-10). Canadian public home care listings reference provincial
-            and territorial health authorities for informational navigation only. Any Sponsored
-            badge reflects a flat-fee placement agreement completely independent of patient
-            volume, clinical referrals, or care outcomes. Always verify licensing, insurance,
-            coverage eligibility, and credentials directly with the provider. In a medical
-            emergency, call 911.
+            and territorial health authorities for informational navigation only. This site is
+            a showcase built to show what homevisit.ai could be used for; the domain is for sale
+            (see <a href="/acquire" onClick={linkClick("/acquire")} className="text-amber-300 underline underline-offset-2 hover:text-amber-200">/acquire</a>).
+            Always verify licensing, insurance, coverage eligibility, and credentials directly with
+            the provider. In a medical emergency, call 911.
           </p>
           <div className="flex flex-wrap items-center justify-between gap-2 pt-2 text-slate-500">
             <span>&copy; {new Date().getFullYear()} homevisit.ai. All rights reserved.</span>

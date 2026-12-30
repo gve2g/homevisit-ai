@@ -2,8 +2,10 @@ import { useRef, useState } from "react";
 import { ArrowDown, CheckCircle2, ExternalLink, Mail, ShieldCheck, Tag } from "lucide-react";
 import { trackEvent } from "../utils/analytics";
 
-export const AFTERNIC_LISTING_URL = "https://www.afternic.com/domain/homevisit.ai";
-export const CONTACT_EMAIL = "hello@newmanual.ca";
+import { SALE_CONFIG } from "../config/sale";
+
+export const AFTERNIC_LISTING_URL = SALE_CONFIG.listingUrl;
+export const CONTACT_EMAIL = SALE_CONFIG.contactEmail;
 
 export function AcquireView() {
   const nameInputRef = useRef<HTMLInputElement | null>(null);
@@ -31,24 +33,36 @@ export function AcquireView() {
     setSubmitting(true);
     setStatus(null);
 
+    // Silent honeypot check
+    if (form.companyFax.trim().length > 0) {
+      setStatus({ ok: true, message: "Thank you. Your inquiry has been received." });
+      setSubmitting(false);
+      return;
+    }
+
     try {
-      const res = await fetch("/api/claim", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          inquiryType: "Acquire homevisit.ai",
-          contactName: form.contactName,
-          contactEmail: form.contactEmail,
-          companyName: form.companyName,
-          offerUsd: form.offerUsd,
-          message: form.message,
-          companyFax: form.companyFax,
-        }),
+      const payload = new URLSearchParams({
+        "form-name": "acquire-homevisit",
+        companyFax: form.companyFax,
+        contactName: form.contactName.trim(),
+        contactEmail: form.contactEmail.trim(),
+        companyName: form.companyName.trim(),
+        offerUsd: form.offerUsd.trim(),
+        message: form.message.trim(),
       });
-      const data = await res.json();
-      if (res.ok && data.ok) {
+
+      const res = await fetch("/", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: payload.toString(),
+      });
+
+      if (res.ok) {
         trackEvent("Inquiry Submitted", { type: "Acquire homevisit.ai" });
-        setStatus({ ok: true, message: data.message });
+        setStatus({
+          ok: true,
+          message: `Thank you! Your acquisition inquiry has been received. Greg will reply to ${form.contactEmail.trim()} by email.`,
+        });
         setForm({
           contactName: "",
           contactEmail: "",
@@ -58,12 +72,9 @@ export function AcquireView() {
           companyFax: "",
         });
       } else {
-        // Keep everything the visitor typed on failure
         setStatus({
           ok: false,
-          message:
-            data.error ||
-            `We could not send your inquiry right now. Please try again or email ${CONTACT_EMAIL} directly.`,
+          message: `We could not send your inquiry right now (HTTP ${res.status}). Please try again or email ${CONTACT_EMAIL} directly.`,
         });
       }
     } catch {
@@ -89,10 +100,22 @@ export function AcquireView() {
           homevisit.ai is for sale
         </h1>
 
-        <p className="text-slate-200 text-base sm:text-lg max-w-2xl leading-relaxed mb-7">
-          The domain suits a company building software for home health visits, such as scheduling,
-          visit verification or clinical documentation.
+        <p className="text-slate-200 text-base sm:text-lg max-w-2xl leading-relaxed mb-5">
+          This site is a showcase directory built to demonstrate one use for the domain, not an
+          operating healthcare business. The name fits companies building home health visit
+          software such as scheduling, visit verification, or clinical documentation.
         </p>
+
+        <div className="flex flex-wrap items-center gap-4 text-sm text-slate-200 mb-7">
+          <div className="bg-white/10 border border-white/15 rounded-xl px-4 py-2">
+            <span className="text-slate-300 text-xs block">Buy Now</span>
+            <span className="font-bold text-white text-base">{SALE_CONFIG.buyNowUsd} USD</span>
+          </div>
+          <div className="bg-white/10 border border-white/15 rounded-xl px-4 py-2">
+            <span className="text-slate-300 text-xs block">Minimum Offer</span>
+            <span className="font-bold text-white text-base">{SALE_CONFIG.minOfferUsd} USD</span>
+          </div>
+        </div>
 
         <div className="flex flex-wrap items-center gap-3">
           <a
@@ -123,9 +146,10 @@ export function AcquireView() {
           <section className="bg-white rounded-2xl border border-slate-200 p-6 space-y-3">
             <h2 className="text-base font-bold text-slate-900">What is included</h2>
             <p className="text-sm text-slate-600 leading-relaxed">
-              The homevisit.ai domain, the source code for this directory, and its compiled list of
-              Canadian home care providers. US agency data comes from the public CMS Provider Data
-              Catalog.
+              The <strong>homevisit.ai</strong> domain name. The showcase site, its source code,
+              and its compiled Canadian home care provider list can be included with the transfer
+              or removed — whichever the buyer prefers. US agency records come from the public CMS
+              Provider Data Catalog.
             </p>
             <ul className="space-y-2 pt-1 text-xs text-slate-600">
               <li className="flex items-start gap-2">
@@ -134,13 +158,16 @@ export function AcquireView() {
               </li>
               <li className="flex items-start gap-2">
                 <CheckCircle2 className="w-4 h-4 text-teal-600 shrink-0 mt-0.5" />
-                <span>Complete React, TypeScript &amp; Netlify Functions codebase</span>
+                <span>Optional React, TypeScript &amp; Netlify Functions showcase codebase</span>
               </li>
               <li className="flex items-start gap-2">
                 <CheckCircle2 className="w-4 h-4 text-teal-600 shrink-0 mt-0.5" />
-                <span>Compiled Canadian home care provider list across all 10 provinces and 3 territories</span>
+                <span>Optional compiled Canadian home care provider list across 13 provinces &amp; territories</span>
               </li>
             </ul>
+            <p className="text-xs text-slate-500 pt-1">
+              No claims are made regarding traffic, revenue, or active users.
+            </p>
           </section>
 
           <section className="bg-white rounded-2xl border border-slate-200 p-6 space-y-3">
@@ -180,11 +207,22 @@ export function AcquireView() {
         >
           <h2 className="text-lg font-bold text-slate-900 mb-1">Send an acquisition inquiry</h2>
           <p className="text-xs text-slate-500 mb-5">
-            Inquiries go straight to Greg at {CONTACT_EMAIL}. Hitting reply responds directly to
-            your email address.
+            Inquiries are collected via Netlify Forms for Greg to review, or email{" "}
+            <a href={`mailto:${CONTACT_EMAIL}`} className="text-teal-700 font-medium hover:underline">
+              {CONTACT_EMAIL}
+            </a>{" "}
+            directly.
           </p>
 
-          <form onSubmit={handleSubmit} className="space-y-4">
+          <form
+            name="acquire-homevisit"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="companyFax"
+            onSubmit={handleSubmit}
+            className="space-y-4"
+          >
+            <input type="hidden" name="form-name" value="acquire-homevisit" />
             {/* Hidden honeypot */}
             <div className="hidden" aria-hidden="true">
               <label>

@@ -206,8 +206,8 @@ function buildStaticPageHtml({ h1, intro, extraHtml = "", listings = [] }) {
       : "";
 
   return `<div style="font-family:Inter,system-ui,sans-serif;color:#0f172a;background:#f8fafc;min-height:100vh;">
-    <div style="background:#fffbeb;border-bottom:1px solid #fde68a;padding:8px 16px;text-align:center;font-size:13px;">
-      homevisit.ai is for sale. <a href="/acquire" style="color:#115e59;font-weight:600;">See details</a>
+    <div style="background:#f1f5f9;border-bottom:1px solid #e2e8f0;padding:8px 16px;text-align:center;font-size:12px;color:#1e293b;">
+      <strong>homevisit.ai is for sale.</strong> This is a showcase directory, not a care provider. <a href="https://www.afternic.com/domain/homevisit.ai" style="color:#115e59;font-weight:600;text-decoration:underline;">See the listing</a> &middot; <a href="/acquire" style="color:#334155;text-decoration:underline;">Acquire details</a>
     </div>
     <header style="background:#fff;border-bottom:1px solid #e2e8f0;padding:16px 24px;">
       <div style="max-width:1152px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:16px;">
@@ -229,8 +229,8 @@ function buildStaticPageHtml({ h1, intro, extraHtml = "", listings = [] }) {
     </main>
     <footer style="background:#0f172a;color:#cbd5e1;padding:24px;margin-top:48px;font-size:12px;">
       <div style="max-width:1152px;margin:0 auto;">
-        <p><a href="/acquire" style="color:#fcd34d;">homevisit.ai is for sale — See details</a> &middot; <a href="/legal" style="color:#94a3b8;">Disclaimers, Privacy &amp; Terms</a></p>
-        <p>homevisit.ai is an independent informational directory. Not affiliated with CMS, HHS, or any provincial health authority.</p>
+        <p>This site is a showcase built to show what homevisit.ai could be used for. <a href="/acquire" style="color:#fcd34d;text-decoration:underline;">The domain is for sale.</a> &middot; <a href="/legal" style="color:#94a3b8;">Disclaimers, Privacy &amp; Terms</a></p>
+        <p>homevisit.ai is run by an independent domain owner, not a care provider or government agency. Not affiliated with CMS, HHS, or any provincial health authority.</p>
       </div>
     </footer>
   </div>`;
@@ -351,12 +351,12 @@ async function run() {
     },
     {
       path: "/for-agencies",
-      title: "List or Feature Your Home Care Agency | homevisit.ai",
+      title: "Corrections & Listing Updates | homevisit.ai",
       description:
-        "Transparent flat-fee featured placement and directory listing submissions for US and Canadian home health agencies. Zero per-lead fees.",
-      h1: "Transparent Flat-Fee Directory Placement",
+        "Submit a directory correction or Canadian listing update for the homevisit.ai showcase directory. No paid placements or per-lead fees.",
+      h1: "Corrections & Listing Updates",
       intro:
-        "homevisit.ai operates a passive, neutral informational directory for US Medicare-certified agencies and listed Canadian providers. Zero per-lead fees and zero patient health data collected.",
+        "homevisit.ai is a showcase informational directory run by an independent domain owner. No paid or sponsored placements are offered. Use this page to flag outdated details or request a Canadian listing update.",
     },
     {
       path: "/about",

@@ -114,9 +114,9 @@ export function useRoute() {
       description =
         "Practical, neutral guides to navigating US Medicare home health benefits, Canadian provincial home care intake, and evaluating home care agencies.";
     } else if (route.page === "for-agencies") {
-      title = "List or Feature Your Home Care Agency | homevisit.ai";
+      title = "Corrections & Listing Updates | homevisit.ai";
       description =
-        "Transparent flat-fee featured placement and directory listing submissions for US and Canadian home health agencies. Zero per-lead fees.";
+        "Submit a directory correction or Canadian listing update for the homevisit.ai showcase directory. No paid placements or per-lead fees.";
     } else if (route.page === "about") {
       title = "About & Data Methodology | homevisit.ai";
     } else if (route.page === "legal") {
