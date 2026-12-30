@@ -94,8 +94,8 @@ async function run() {
   {
     const resHome = await fetch(`${BASE}/`);
     const htmlHome = await resHome.text();
-    assert(htmlHome.includes('name="acquire-homevisit"'), "Home HTML missing acquire-homevisit Netlify form");
-    assert(htmlHome.includes('name="agency-update"'), "Home HTML missing agency-update Netlify form");
+    assert(/name=["']acquire-homevisit["']/.test(htmlHome), "Home HTML missing acquire-homevisit Netlify form");
+    assert(/name=["']agency-update["']/.test(htmlHome), "Home HTML missing agency-update Netlify form");
     console.log("  [PASS] Netlify Forms registration markup present for acquire-homevisit & agency-update");
   }
 
