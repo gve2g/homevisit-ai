@@ -61,9 +61,9 @@ export function AgencyFormFields({
         "form-name": "agency-update",
         companyFax: form.companyFax || "",
         inquiryType: form.inquiryType,
-        companyName: form.companyName.trim(),
-        contactName: form.contactName.trim(),
-        contactEmail: form.contactEmail.trim(),
+        companyName: (form.companyName || "").trim(),
+        contactName: (form.contactName || "").trim(),
+        contactEmail: (form.contactEmail || "").trim(),
         phone: (form.phone || "").trim(),
         country: form.country || "US",
         stateProvince: (form.stateProvince || "").trim(),
@@ -84,7 +84,7 @@ export function AgencyFormFields({
         trackEvent("Inquiry Submitted", { type: form.inquiryType });
         setStatus({
           ok: true,
-          message: `Thank you! Your listing update request has been submitted. Greg will follow up at ${form.contactEmail.trim()} if needed.`,
+          message: `Thank you! Your listing update request has been submitted. Greg will follow up at ${(form.contactEmail || "").trim()} if needed.`,
         });
         setForm({
           inquiryType: form.inquiryType,
